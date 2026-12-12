@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="ÇAŞIR-AI logosu: dron ve mantar">
+  <title>ÇAŞIR-AI logosu</title>
+  <!-- Rotor halkalari -->
+  <ellipse cx="182" cy="102" rx="110" ry="37" fill="none" stroke="#7FAA9C" stroke-width="30" transform="rotate(-8 182 102)"/>
+  <ellipse cx="618" cy="102" rx="110" ry="37" fill="none" stroke="#7FAA9C" stroke-width="30" transform="rotate(8 618 102)"/>
+  <!-- Kollari ve govde (ayni renk: tek siluet) -->
+  <circle cx="188" cy="172" r="36" fill="#153E34"/>
+  <circle cx="612" cy="172" r="36" fill="#153E34"/>
+  <path d="M398 196 L196 180" stroke="#153E34" stroke-width="58" stroke-linecap="round"/>
+  <path d="M402 196 L604 180" stroke="#153E34" stroke-width="58" stroke-linecap="round"/>
+  <ellipse cx="400" cy="228" rx="138" ry="98" fill="#153E34"/>
+  <!-- Sapka tabani -->
+  <path d="M292 262 L508 262 L648 436 Q400 508 152 436 Z" fill="#153E34"/>
+  <!-- Lamel alani -->
+  <ellipse cx="400" cy="505" rx="192" ry="72" fill="#153E34"/>
+  <!-- Sapka krem bandi -->
+  <path d="M138 438 Q400 330 662 438 Q648 528 400 550 Q152 528 138 438 Z" fill="#F1E3CF"/>
+  <!-- Lameller (beyaz) -->
+  <g fill="#FFFFFF">
+    <path d="M384 488 Q400 462 416 488 Q412 530 400 548 Q388 530 384 488 Z"/>
+    <path d="M384 488 Q400 462 416 488 Q412 530 400 548 Q388 530 384 488 Z" transform="rotate(-38 400 535)"/>
+    <path d="M384 488 Q400 462 416 488 Q412 530 400 548 Q388 530 384 488 Z" transform="rotate(38 400 535)"/>
+  </g>
+  <!-- Sap (govde) -->
+  <path d="M344 538 C328 622 326 664 348 698 Q400 730 452 698 C474 664 472 622 456 538 Z" fill="#153E34"/>
+  <!-- Odak karelajı + nokta -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="16">
+    <path d="M374 196 H338 V232"/>
+    <path d="M426 196 H462 V232"/>
+    <path d="M338 266 V302 H374"/>
+    <path d="M462 266 V302 H426"/>
+  </g>
+  <circle cx="400" cy="249" r="34" fill="#DCA55E"/>
+  <!-- Alt yay + noktalar -->
+  <path d="M400 648 L400 722" stroke="#7FAA9C" stroke-width="24"/>
+  <path d="M228 638 Q400 752 572 638" fill="none" stroke="#7FAA9C" stroke-width="24"/>
+  <circle cx="228" cy="630" r="28" fill="#7FAA9C"/>
+  <circle cx="400" cy="634" r="30" fill="#7FAA9C"/>
+  <circle cx="572" cy="630" r="28" fill="#7FAA9C"/>
+</svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/rapor/img/previews_logo-concepts_logo-1024.png" width="180" alt="ÇAŞIR-AI logo"/>
+<img src="docs/logo.svg" width="170" alt="ÇAŞIR-AI logo"/>
 
 # ÇAŞIR-AI
 
