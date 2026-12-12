@@ -1,0 +1,24 @@
+{
+  "weights": "/Users/notroot/casir-ai/models/mushroom-yolo26-2cls/weights/best.pt",
+  "sha256": "a91c059a9910f6333cf0eb25281eadb9d78d8bf830ae89056fefb3f0bc5f383b",
+  "split": "test",
+  "imgsz": 640,
+  "precision": 0.8739272213748754,
+  "recall": 0.811787613981763,
+  "map50": 0.8609097609924572,
+  "map50_95": 0.7024425489339892,
+  "per_class": {
+    "mushroom": {
+      "precision": 0.9171980587112291,
+      "recall": 0.824468085106383,
+      "map50": 0.8649909624201823,
+      "map50_95": 0.7334821029301084
+    },
+    "other_mushroom": {
+      "precision": 0.8306563840385217,
+      "recall": 0.7991071428571429,
+      "map50": 0.856828559564732,
+      "map50_95": 0.6714029949378698
+    }
+  }
+}

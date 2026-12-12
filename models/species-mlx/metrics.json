@@ -1,0 +1,212 @@
+{
+  "classes": [
+    "casir_mantari",
+    "melanoleuca_cognata",
+    "lycoperdon_pratense",
+    "entoloma_sericeum",
+    "hygrocybe_conica",
+    "clitocybe_rivulosa",
+    "background"
+  ],
+  "size": 64,
+  "min_px": 22,
+  "crops": {
+    "train": {
+      "casir_mantari": 3689,
+      "melanoleuca_cognata": 254,
+      "lycoperdon_pratense": 189,
+      "entoloma_sericeum": 184,
+      "hygrocybe_conica": 200,
+      "clitocybe_rivulosa": 294,
+      "background": 3394
+    },
+    "val": {
+      "casir_mantari": 509,
+      "melanoleuca_cognata": 48,
+      "lycoperdon_pratense": 54,
+      "entoloma_sericeum": 34,
+      "hygrocybe_conica": 41,
+      "clitocybe_rivulosa": 94,
+      "background": 463
+    },
+    "test": {
+      "casir_mantari": 516,
+      "melanoleuca_cognata": 52,
+      "lycoperdon_pratense": 56,
+      "entoloma_sericeum": 34,
+      "hygrocybe_conica": 81,
+      "clitocybe_rivulosa": 94,
+      "background": 439
+    }
+  },
+  "validation": {
+    "accuracy": 0.9477071600965407,
+    "balanced_accuracy": 0.9757466978793756,
+    "casir_vs_other_accuracy": 0.9710378117457763,
+    "mushroom_kept": 0.9961538461538462,
+    "background_rejected": 0.9352051835853131,
+    "per_class_recall": {
+      "casir_mantari": 0.93713163064833,
+      "melanoleuca_cognata": 0.9791666666666666,
+      "lycoperdon_pratense": 1.0,
+      "entoloma_sericeum": 1.0,
+      "hygrocybe_conica": 1.0,
+      "clitocybe_rivulosa": 0.9787234042553191,
+      "background": 0.9352051835853131
+    },
+    "confusion": [
+      [
+        477,
+        0,
+        25,
+        4,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        47,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        54,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        34,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        41,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        92,
+        0
+      ],
+      [
+        4,
+        0,
+        8,
+        15,
+        1,
+        2,
+        433
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.9614779874213837,
+    "balanced_accuracy": 0.9747134820600939,
+    "casir_vs_other_accuracy": 0.9772012578616353,
+    "mushroom_kept": 0.9963985594237695,
+    "background_rejected": 0.9635535307517085,
+    "per_class_recall": {
+      "casir_mantari": 0.9476744186046512,
+      "melanoleuca_cognata": 0.9615384615384616,
+      "lycoperdon_pratense": 0.9821428571428571,
+      "entoloma_sericeum": 1.0,
+      "hygrocybe_conica": 1.0,
+      "clitocybe_rivulosa": 0.9680851063829787,
+      "background": 0.9635535307517085
+    },
+    "confusion": [
+      [
+        489,
+        3,
+        20,
+        0,
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        50,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        55,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        34,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        81,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        0,
+        91,
+        0
+      ],
+      [
+        1,
+        4,
+        0,
+        6,
+        4,
+        1,
+        423
+      ]
+    ]
+  },
+  "datasets": [
+    "/Users/notroot/casir-ai/datasets/dataset-2cls-1000",
+    "/Users/notroot/casir-ai/datasets/dataset-2cls-close",
+    "/Users/notroot/casir-ai/datasets/dataset-2cls-species"
+  ],
+  "extra": [
+    "datasets/survey-crops.npz"
+  ]
+}

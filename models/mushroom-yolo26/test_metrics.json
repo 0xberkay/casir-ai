@@ -1,0 +1,10 @@
+{
+  "weights": "/Users/notroot/casir-ai/models/mushroom-yolo26/weights/best.pt",
+  "sha256": "cba41347bf288f4021c5aecd070355eeb6a67cbfaa42c84fda719922ba21d1c9",
+  "split": "test",
+  "imgsz": 640,
+  "precision": 0.8330420500314286,
+  "recall": 0.7014925373134329,
+  "map50": 0.7471525351522305,
+  "map50_95": 0.5253352862432057
+}
