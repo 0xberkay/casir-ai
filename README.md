@@ -305,4 +305,4 @@ previews/    Üretilmiş ekran görüntüleri (repo dışı, .gitignore'lu)
 
 Her aşama için başsız Godot testleri bulunur: arazi ve collision kabulü, bölge/tarama planı, çaşır tespit kapsaması, YOLO uçuş testi, yakın sınıflandırma ve veri seti örtülmesi. Ham ölçümler `docs/*.json` ve `models/*/metrics.json` dosyalarındadır. Grafikler `docs/rapor/make_charts.py`, diyagramlar `make_diagrams.py` ile üretilmiştir. Tüm metrikler Apple M3 (16 GB) üzerinde, sentetik test setlerinde ölçülmüştür.
 
-Asset lisansları (PolyHaven CC0 vb. atıflar) için bkz. **[docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md)**. Tam proje raporu: **[docs/rapor/rapor.html](docs/rapor/rapor.html)** ve **[docs/CASIR_AI_Proje_Raporu.pdf](docs/CASIR_AI_Proje_Raporu.pdf)**.
+Kod lisansı: **[LICENSE](LICENSE)** (Apache-2.0) ve **[NOTICE](NOTICE)**. Asset lisansları (PolyHaven CC0 vb. atıflar) için bkz. **[docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md)**. Tam proje raporu: **[docs/rapor/rapor.html](docs/rapor/rapor.html)** ve **[docs/CASIR_AI_Proje_Raporu.pdf](docs/CASIR_AI_Proje_Raporu.pdf)**.

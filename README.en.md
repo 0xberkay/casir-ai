@@ -301,4 +301,4 @@ previews/    Generated screenshots (not in repo, gitignored)
 
 Headless Godot tests cover every stage: terrain and collision acceptance, zone/scan planning, çaşır spotting coverage, the YOLO flight test, close classification and dataset occlusion. Raw measurements live in `docs/*.json` and `models/*/metrics.json`. Charts are produced by `docs/rapor/make_charts.py`, diagrams by `make_diagrams.py`. All metrics were measured on an Apple M3 (16 GB) on synthetic test sets.
 
-For asset licences (PolyHaven CC0 and other attributions) see **[docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md)**. Full project report: **[docs/rapor/rapor.html](docs/rapor/rapor.html)** and **[docs/CASIR_AI_Proje_Raporu.pdf](docs/CASIR_AI_Proje_Raporu.pdf)**.
+Code licence: **[LICENSE](LICENSE)** (Apache-2.0) and **[NOTICE](NOTICE)**. For asset licences (PolyHaven CC0 and other attributions) see **[docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md)**. Full project report: **[docs/rapor/rapor.html](docs/rapor/rapor.html)** and **[docs/CASIR_AI_Proje_Raporu.pdf](docs/CASIR_AI_Proje_Raporu.pdf)**.
