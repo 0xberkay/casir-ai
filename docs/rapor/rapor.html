@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>ÇAŞIR-AI · Proje Raporu</title>
+<style>
+@page { size: A4; margin: 15mm 15mm 17mm 15mm;
+  @bottom-left { content: "ÇAŞIR-AI · Proje raporu"; font: 7.5pt "Helvetica Neue", Helvetica, sans-serif; color: #8a948b; }
+  @bottom-right { content: counter(page); font: 600 8pt "Helvetica Neue", Helvetica, sans-serif; color: #2f7d32; }
+}
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+:root { --ink:#1b211c; --ink2:#5b655d; --line:#e1e7df; --brand:#2f7d32; --lime:#b5e853; --bg:#f4f7f2; --dark:#12261a; --blue:#257de0; --orange:#f47230; --aqua:#00b894; }
+* { box-sizing:border-box; }
+html, body { margin:0; padding:0; }
+body { font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; color:var(--ink); font-size:9.6pt; line-height:1.5; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+p { margin:0 0 2.4mm; }
+b { font-weight:600; }
+code { font-family:"SF Mono", Menlo, monospace; font-size:8pt; background:#eef2ec; padding:0.2mm 1.2mm; border-radius:2px; }
+.page { page-break-after:always; break-after:page; }
+.page:last-child { page-break-after:auto; break-after:auto; }
+
+/* Bölüm başlığı */
+.sec { display:flex; align-items:flex-end; gap:4mm; margin:0 0 5mm; padding-bottom:3mm; border-bottom:1px solid var(--line); }
+.sec .n { font-size:30pt; font-weight:800; color:var(--lime); line-height:0.8; -webkit-text-stroke:0.6px var(--brand); }
+.sec .t small { display:block; font-size:7.5pt; letter-spacing:1.2pt; text-transform:uppercase; color:var(--brand); font-weight:700; margin-bottom:0.8mm; }
+.sec .t h2 { margin:0; font-size:19pt; color:var(--dark); line-height:1.1; letter-spacing:-0.3pt; }
+h3 { font-size:11pt; color:var(--dark); margin:5mm 0 2mm; display:flex; align-items:center; gap:2mm; }
+h3::before { content:""; width:3px; height:11pt; background:var(--brand); border-radius:2px; }
+.lead { font-size:10.8pt; color:#3d473f; line-height:1.55; }
+
+figure { margin:0 0 3mm; }
+figure img { width:100%; display:block; border-radius:5px; }
+figure.diag img { border-radius:8px; }
+figcaption { font-size:7.8pt; color:var(--ink2); margin-top:1.4mm; }
+figcaption b { color:var(--ink); }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+.grid2-1 { display:grid; grid-template-columns:1.3fr 1fr; gap:5mm; align-items:start; }
+.grid1-2 { display:grid; grid-template-columns:1fr 1.3fr; gap:5mm; align-items:start; }
+
+table { width:100%; border-collapse:collapse; font-size:8.5pt; margin:1mm 0 3mm; }
+th { text-align:left; color:var(--ink2); font-weight:600; font-size:7.5pt; text-transform:uppercase; letter-spacing:0.4pt; border-bottom:1.5px solid var(--dark); padding:1.4mm 2mm; }
+td { border-bottom:1px solid var(--line); padding:1.5mm 2mm; vertical-align:top; }
+td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+tr.hl td { background:#eef7e2; }
+tr.hl td:first-child { font-weight:600; }
+
+.note { background:var(--bg); border-left:3px solid var(--lime); padding:2.5mm 3.5mm; font-size:8.5pt; color:#3d473f; margin:2mm 0 3mm; border-radius:0 4px 4px 0; }
+.kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:3mm; margin:4mm 0 5mm; }
+.kpi { background:var(--dark); border-radius:6px; padding:3.2mm 3.5mm; color:#cfe8c4; }
+.kpi b { display:block; font-size:18pt; color:var(--lime); line-height:1.1; font-weight:700; }
+.kpi span { font-size:7.8pt; }
+ul { margin:0 0 3mm; padding-left:4.5mm; }
+li { margin-bottom:1.1mm; }
+li::marker { color:var(--brand); }
+
+/* Kullanım alanı kartları */
+.uses { display:grid; grid-template-columns:1fr 1fr; gap:3mm; }
+.use { border:1px solid var(--line); border-radius:6px; padding:3mm 3.5mm; background:#fff; }
+.use .ic { width:7mm; height:7mm; border-radius:2mm; background:var(--bg); color:var(--brand); font-weight:800; display:flex; align-items:center; justify-content:center; font-size:10pt; float:left; margin-right:2.5mm; }
+.use b { display:block; color:var(--dark); font-size:9.4pt; margin-bottom:0.6mm; }
+.use span { font-size:8.3pt; color:var(--ink2); display:block; overflow:hidden; }
+
+/* Kapak */
+.cover { height:297mm; position:relative; background:var(--dark); color:#fff; overflow:hidden; }
+.cover .hero { position:absolute; inset:0 0 auto 0; height:180mm; background:url(img/previews_erzurum_godot_panorama.jpg) center 40%/cover; }
+.cover .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(18,38,26,0.15) 0%, rgba(18,38,26,0) 30%, rgba(18,38,26,1) 100%); }
+.cover .top { position:absolute; top:14mm; left:18mm; right:18mm; display:flex; justify-content:space-between; font-size:8pt; letter-spacing:1.5pt; text-transform:uppercase; color:#e8f3e1; font-weight:600; }
+.cover .body { position:absolute; left:18mm; right:18mm; top:138mm; }
+.cover .logo { width:24mm; height:24mm; border-radius:6mm; display:block; margin-bottom:6mm; box-shadow:0 2mm 6mm rgba(0,0,0,0.35); }
+.cover h1 { font-size:46pt; letter-spacing:-1pt; margin:0; line-height:1; }
+.cover h1 span { color:var(--lime); }
+.cover .sub { font-size:14.5pt; color:#d7ecd0; margin:4mm 0 9mm; max-width:160mm; line-height:1.4; }
+.cover .meta { font-size:9pt; color:#9fb6a3; border-top:1px solid #2f4a37; padding-top:4mm; display:flex; gap:12mm; }
+.cover .meta b { color:#fff; display:block; font-weight:600; }
+.cover .chips { position:absolute; left:18mm; right:18mm; bottom:16mm; display:grid; grid-template-columns:repeat(4,1fr); gap:3mm; }
+.cover .chip { background:#1b3524; border:1px solid #2a4a33; border-radius:6px; padding:3.5mm; }
+.cover .chip b { font-size:17pt; display:block; color:var(--lime); }
+.cover .chip span { font-size:7.8pt; color:#9fb6a3; }
+
+/* İçindekiler */
+.toc { display:grid; grid-template-columns:repeat(4,1fr); gap:1.5mm 3mm; margin:0 0 5mm; font-size:8.3pt; }
+.toc div { border-top:2px solid var(--lime); padding-top:1.2mm; color:var(--ink2); }
+.toc div b { color:var(--brand); margin-right:1.2mm; }
+
+/* Görev adımları */
+.steps { display:grid; grid-template-columns:repeat(6,1fr); gap:2.2mm; }
+.step { border-radius:5px; overflow:hidden; background:#fff; border:1px solid var(--line); }
+.step img { width:100%; height:24mm; object-fit:cover; display:block; }
+.step .t { padding:1.6mm 2mm 2mm; font-size:7.2pt; line-height:1.35; color:var(--ink2); }
+.step .t b { display:block; color:var(--dark); font-size:8pt; margin-bottom:0.5mm; }
+.step .t b em { font-style:normal; color:#fff; background:var(--brand); border-radius:50%; display:inline-block; width:4.2mm; height:4.2mm; text-align:center; line-height:4.2mm; font-size:7pt; margin-right:1.2mm; }
+
+/* Telefonlar */
+.phones { display:grid; grid-template-columns:repeat(4,1fr); gap:4mm; margin:2mm 0 3mm; }
+.phone { background:#0c1410; border-radius:5mm; padding:2.2mm; box-shadow:0 1.5mm 4mm rgba(0,0,0,0.18); }
+.phone img { width:100%; border-radius:3.2mm; display:block; }
+.phone-cap { font-size:7.8pt; color:var(--ink2); margin-top:2mm; text-align:center; }
+.phone-cap b { display:block; color:var(--dark); font-size:8.6pt; }
+
+.footer-note { font-size:7.5pt; color:var(--ink2); margin-top:5mm; border-top:1px solid var(--line); padding-top:2mm; }
+</style>
+</head>
+<body>
+
+<!-- ============ KAPAK ============ -->
+<section class="cover page">
+  <div class="hero"></div>
+  <div class="top"><span>Proje raporu</span><span>Aralık 2026</span></div>
+  <div class="body">
+    <img class="logo" src="img/previews_logo-concepts_logo-1024.png" alt="">
+    <h1>ÇAŞIR<span>-AI</span></h1>
+    <div class="sub">Dron ve yapay zekâ ile yaylada otonom çaşır mantarı arama sistemi: dijital ikiz, sentetik veri, üç model ve mobil uygulama</div>
+    <div class="meta">
+      <div><b>Simülasyon</b>Godot 4.7 · Blender 5.3</div>
+      <div><b>Yapay zekâ</b>YOLO26n · Apple MLX</div>
+      <div><b>Mobil</b>Kotlin · Jetpack Compose</div>
+      <div><b>Donanım</b>MacBook Air M3, 16 GB</div>
+    </div>
+  </div>
+  <div class="chips">
+    <div class="chip"><b>0,86</b><span>mAP50 · YOLO26n (2 sınıf)</span></div>
+    <div class="chip"><b>%97,1</b><span>tür sınıflandırıcı test doğruluğu</span></div>
+    <div class="chip"><b>97 / 97</b><span>bölgedeki mantar hedefli taramada kaldı</span></div>
+    <div class="chip"><b>25 ms</b><span>uçuş sırasında MLX çıkarım süresi</span></div>
+  </div>
+</section>
+
+<!-- ============ 1. ÖZET ============ -->
+<section class="page">
+  <div class="toc">
+    <div><b>01</b>Proje özeti</div><div><b>02</b>Sistem mimarisi</div><div><b>03</b>Otonom arama görevi</div><div><b>04</b>Simülasyon ortamı</div>
+    <div><b>05</b>Sentetik veri</div><div><b>06</b>Model performansları</div><div><b>07</b>Mobil uygulama</div><div><b>08</b>Sınırlar ve yol haritası</div>
+  </div>
+  <div class="sec"><div class="n">01</div><div class="t"><small>Neden ÇAŞIR-AI?</small><h2>Proje özeti</h2></div></div>
+  <p class="lead">ÇAŞIR-AI, Doğu Anadolu yaylalarında çaşır bitkisinin (Prangos/Ferula) kuru kökleri çevresinde çıkan çaşır mantarını bir dronun otonom olarak bulmasını hedefleyen uçtan uca bir sistemdir. Gerçek saha verisi az ve pahalı olduğu için proje önce fotogerçekçi bir <b>dijital ikiz</b> kurar. Etiketli eğitim verisini bu ortamda üretir, modelleri eğitir ve arama görevinin tamamını simülasyonda test eder.</p>
+
+  <div class="kpis">
+    <div class="kpi"><b>500×500 m</b><span>prosedürel Erzurum yaylası</span></div>
+    <div class="kpi"><b>3 model</b><span>çaşır · mantar · tür</span></div>
+    <div class="kpi"><b>3.300+</b><span>piksel doğru etiketli kare</span></div>
+    <div class="kpi"><b>6 tür</b><span>çaşır mantarı + 5 benzer tür</span></div>
+  </div>
+
+  <div class="grid2-1">
+    <div>
+      <h3>Çözülen problem</h3>
+      <p>Çaşır mantarı yüksek değerli, mevsimlik bir üründür. Toplayıcılar geniş ve engebeli meralarda saatlerce yürüyerek arama yapar. Mantar küçüktür (3–20 cm), çimen arasında kısmen gizlidir ve aynı merada ona benzeyen başka türler de yetişir. Bu nedenle arama yavaş, yorucu ve şansa bağlıdır.</p>
+      <h3>Yaklaşım</h3>
+      <p>Sistem ekolojik bir ipucu kullanır: mantar, çaşır bitkisinin kuruyan sap ve kök kalıntıları çevresinde çıkar. Dron önce yüksekten çaşır öbeklerini bulur, ardından yalnız bu alanlarda alçaktan tarar. Taranan alan yaklaşık yarıya iner ve mantar kaçırılmaz.</p>
+    </div>
+    <figure>
+      <img src="img/previews_godot_closeup.jpg" alt="">
+      <figcaption>Simülasyonda çaşır mantarı yakın planı: eksantrik sap, dalgalı şapka kenarı.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Neye çözüm olabilir?</h3>
+  <div class="uses">
+    <div class="use"><div class="ic">1</div><b>Mantar toplayıcıları ve kooperatifler</b><span>Arama süresini kısaltır. Bulunan mantarlar telefonda harita pini olarak düşer, toplayıcı doğrudan noktaya yürür.</span></div>
+    <div class="use"><div class="ic">2</div><b>Yayla ekolojisi ve sürdürülebilir hasat</b><span>Çaşır öbeklerinin ve mantar yoğunluğunun bölge bölge haritası. Aşırı toplanan alanların izlenmesine temel olur.</span></div>
+    <div class="use"><div class="ic">3</div><b>Benzer türlerin ayrımı</b><span>Aynı merada yetişen 5 hedef dışı türü ayrı sınıflar. Yanlış toplamaya karşı ön filtredir; yenilebilirlik kararı yerine geçmez.</span></div>
+    <div class="use"><div class="ic">4</div><b>Veri kıtlığı olan görüntü işleme</b><span>Dataset Studio maske ve YOLO etiketlerini otomatik üretir. Yabani bitki, tıbbi ot ve zararlı tespitine uyarlanabilir.</span></div>
+    <div class="use"><div class="ic">5</div><b>Küçük nesne arayan dron görevleri</b><span>"Ucuz ipucuyla daralt, pahalı modelle doğrula" deseni hassas tarım, kayıp eşya arama ve çevre izlemeye taşınabilir.</span></div>
+    <div class="use"><div class="ic">6</div><b>Tamamen yerel ve bağlantısız çalışma</b><span>Tüm çıkarım Apple Silicon GPU'sunda MLX ile, internet olmadan yapılır. Saha koşullarına uygun bir mimaridir.</span></div>
+  </div>
+</section>
+
+<!-- ============ 2. MİMARİ ============ -->
+<section class="page">
+  <div class="sec"><div class="n">02</div><div class="t"><small>Nasıl çalışır?</small><h2>Sistem mimarisi</h2></div></div>
+  <p>Sistem dört katmandan oluşur: istemciler, Godot çalışma zamanı, yerel yapay zekâ servisleri ve çevrim dışı içerik/eğitim hattı. Godot, Python çıkarım sürecini kendisi başlatır ve stdin/stdout üzerinden konuşur. Android uygulaması mobil köprüye TCP ile bağlanır.</p>
+  <figure class="diag"><img src="diagrams/architecture.svg" alt=""><figcaption><b>Şekil 1.</b> Katmanlı sistem mimarisi. Renkler katmanı gösterir: turuncu istemci, yeşil Godot, mavi yapay zekâ, turkuaz çevrim dışı hat.</figcaption></figure>
+
+  <h3>Teknoloji yığını</h3>
+  <table>
+    <tr><th style="width:22%">Bileşen</th><th style="width:36%">Teknoloji</th><th>Rol</th></tr>
+    <tr><td>3B içerik</td><td>Blender 5.3, Geometry Nodes, Blender MCP</td><td>Arazi, bitki ve mantar modelleri, PBR dokular, GLB dışa aktarma</td></tr>
+    <tr><td>Simülasyon</td><td>Godot 4.7.2 (Forward+, Metal), GDScript, özel shader'lar</td><td>Dijital ikiz, dron fiziği, görev mantığı, veri üretimi</td></tr>
+    <tr><td>Nesne tespiti</td><td>Ultralytics YOLO26n → MLX</td><td>Alçak irtifada mantar kutuları, 2 sınıf</td></tr>
+    <tr><td>Segmentasyon / sınıflandırma</td><td>Apple MLX (özel ağlar)</td><td>Üstten çaşır maskesi, yakın bakışta tür tanıma</td></tr>
+    <tr><td>Mobil</td><td>Kotlin, Jetpack Compose, TCP soket</td><td>Canlı kamera, harita pinleri, buluntu listesi</td></tr>
+    <tr><td>Test / QA</td><td>Başsız Godot testleri, NumPy/Pillow denetimi</td><td>Kabul testleri, veri seti ve model tutarlılığı</td></tr>
+  </table>
+</section>
+
+<!-- ============ 3. GÖREV ============ -->
+<section class="page">
+  <div class="sec"><div class="n">03</div><div class="t"><small>Uçtan uca akış</small><h2>Otonom arama görevi</h2></div></div>
+  <p>Görev, harita oluşturucunun ürettiği çaşır bölgelerini kuzeyden güneye sırayla gezer. Her bölgede ucuz ve geniş görüşlü model alanı daraltır; pahalı ve hassas modeller yalnız aday noktalarda çalışır.</p>
+  <figure class="diag"><img src="diagrams/flight_profile.svg" alt=""><figcaption><b>Şekil 2.</b> Bir bölgedeki uçuş profili: üstten keşif, hedefli alçak tarama, yakın inceleme, engel aşma ve dönüş.</figcaption></figure>
+
+  <div class="steps">
+    <div class="step"><img src="img/previews_overview_s1907_zone_1.jpg" alt=""><div class="t"><b><em>1</em>Üstten kare</b>25 m, 70° görüş, kuzey yukarı.</div></div>
+    <div class="step"><img src="img/previews_overview_s1907_zone_1_casir.jpg" alt=""><div class="t"><b><em>2</em>Çaşır maskesi</b>MLX segmentasyon, araziye izdüşüm.</div></div>
+    <div class="step"><img src="img/previews_zones_4_scanning.jpg" alt=""><div class="t"><b><em>3</em>Şerit tarama</b>1,12 m irtifa, 0,9 m aralık.</div></div>
+    <div class="step"><img src="img/yolo_frame.jpg" alt=""><div class="t"><b><em>4</em>YOLO kutuları</b>Kare başına ~25 ms (MLX).</div></div>
+    <div class="step"><img src="img/previews_report_3_inspect.jpg" alt=""><div class="t"><b><em>5</em>İnceleme</b>Kullanıcı tespiti yakından doğrular.</div></div>
+    <div class="step"><img src="img/previews_report_2_report.jpg" alt=""><div class="t"><b><em>6</em>Final raporu</b>Harita, liste, bölge tablosu.</div></div>
+  </div>
+
+</section>
+
+<section class="page">
+  <h3 style="margin-top:0">Hedefli taramanın kazancı</h3>
+  <figure class="diag"><img src="diagrams/targeted_scan.svg" alt=""><figcaption><b>Şekil 3.</b> Tam bölge taraması ile çaşır güdümlü hedefli taramanın karşılaştırması (şematik). Değerler <code>verify_casir_spotting</code> testinden: 3 tohum, 12 bölge.</figcaption></figure>
+  <div class="grid1-2">
+    <div>
+      <p>Hedefli tarama, çaşır öbeklerinin 2 m çevresine odaklanır. Bu tampon, yeşil olmayan kuru sap ve kök kalıntılarını ve çevrelerindeki mantarları da kapsar.</p>
+      <ul>
+        <li>Bölgedeki mantarların <b>97/97'si</b> taramanın içinde kaldı.</li>
+        <li>Taranan alan tam bölgenin <b>%53</b>'üne indi.</li>
+        <li>Tarama hattı uzunluğu <b>%60</b>'a indi.</li>
+        <li>Bölge başına çaşır tespiti 26–46 ms sürdü.</li>
+      </ul>
+    </div>
+    <div>
+      <figure><img src="charts/threshold.png" alt=""><figcaption><b>Şekil 4.</b> Onay eşiğinin etkisi, aynı bölge ve 10 gerçek mantar.</figcaption></figure>
+    </div>
+  </div>
+  <div class="note"><b>Eşik ayarı.</b> 0,65 eşikte yanlış pozitiflerin hepsi çaşır yaprağı ve kuru sap üzerindeydi ve güvenleri ≤ 0,86 idi. Doğru tespitlerin hepsi ≥ 0,87 idi. Eşik 0,87'ye çıkarılınca kesinlik %29'dan %91'e yükseldi, bulunan mantar sayısı değişmedi. Kalıcı çözüm, çaşır yapraklarını zor negatif olarak içeren veriyle yeniden eğitimdir.</div>
+
+  <h3>Tespitten onaya: karar mantığı</h3>
+  <figure class="diag"><img src="diagrams/decision.svg" alt=""><figcaption><b>Şekil 5.</b> Bir adayın onaylı çaşır mantarı, "diğer tür" veya arka plan olarak sınıflanması.</figcaption></figure>
+</section>
+
+<!-- ============ 4. SİMÜLASYON ============ -->
+<section class="page">
+  <div class="sec"><div class="n">04</div><div class="t"><small>Dijital ikiz</small><h2>Simülasyon ortamı</h2></div></div>
+  <p>Ortam, Erzurum Palandöken meralarının mayıs sonu ve haziran başı görünümünden esinlenir; gerçek bir konumun kopyası değildir. Arazi prosedürel olarak üretilir, bitki örtüsü yerel flora kaynaklarındaki taksonlara göre modellenir. Dağılımlar seed ile belirlenir ve tekrarlanabilir.</p>
+  <div class="grid2">
+    <figure><img src="img/previews_erzurum_godot_panorama.jpg" alt=""><figcaption>Yayla panoraması (Godot, Forward+).</figcaption></figure>
+    <figure><img src="img/previews_godot_drone_chase.jpg" alt=""><figcaption>Survey dronu, takip kamerası.</figcaption></figure>
+    <figure><img src="img/previews_erzurum_godot_close_casir.jpg" alt=""><figcaption>Çiçekli çaşır bitkisi (temsili Prangos/Ferula).</figcaption></figure>
+    <figure><img src="img/previews_other_mushrooms_godot_lineup.jpg" alt=""><figcaption>Hedef dışı 5 mantar türü, 19 model varyasyonu.</figcaption></figure>
+  </div>
+  <table>
+    <tr><th style="width:20%">Öğe</th><th>Ayrıntı</th></tr>
+    <tr><td>Arazi</td><td>500 × 500 m, 1 m ızgara. Domain-warp çok ölçekli gürültü, 4×4 parça, 8 × 8 km uzak dağlar. Raycast hatası en çok 1,5 cm.</td></tr>
+    <tr><td>Ekosistem</td><td>13 bitki taksonu, 77 varlık, 231 LOD mesh (Festuca, Thymus, Astragalus, Rheum ribes…). 24 m MultiMesh hücreleri.</td></tr>
+    <tr><td>Çaşır</td><td>5 varyasyon: genç rozet, çiçekli, meyveli, kuru sap, kuru kök kalıntısı. Düzensiz elips biçimli çaşır bölgeleri.</td></tr>
+    <tr><td>Çaşır mantarı</td><td>Genç, yetişkin, yaşlı, düzensiz, küme. Şapka 3,5–18,7 cm. Kuru sap/kök çevresinde 0,15–1,1 m. Yaklaşık %40'ı kısmen çimen örtülü.</td></tr>
+    <tr><td>Hedef dışı türler</td><td>Melanoleuca cognata, Lycoperdon pratense, Entoloma sericeum, Hygrocybe conica, Clitocybe rivulosa; her biri kendi habitat tercihiyle.</td></tr>
+    <tr><td>Diğer</td><td>317 m dere, kaya çıkıntıları, hayvan patikaları, tezek; çam, ardıç, kavak, söğüt.</td></tr>
+  </table>
+</section>
+
+<!-- ============ 5. SENTETİK VERİ ============ -->
+<section class="page">
+  <div class="sec"><div class="n">05</div><div class="t"><small>Etiketli veri, otomatik</small><h2>Sentetik veri: Dataset Studio</h2></div></div>
+  <p>Dataset Studio, simülasyonun içinden aynı kamera ayarlarına sahip iki SubViewport kullanır. Biri RGB görüntüyü, diğeri kayıpsız instance maskesini çizer. YOLO kutuları maskedeki görünür piksellerden hesaplanır: kısmen çimen arkasındaki mantar doğru kutulanır, tamamen gizlenen mantar etiketlenmez.</p>
+  <figure class="diag"><img src="diagrams/data_pipeline.svg" alt=""><figcaption><b>Şekil 6.</b> Veri üretim hattı ve çıktı dosyaları.</figcaption></figure>
+  <div class="grid2-1">
+    <figure><img src="img/datasets_pilot-100_qa_examples.jpg" alt=""><figcaption>RGB kareler; sağ altta instance maskeleri, YOLO kutularıyla.</figcaption></figure>
+    <div>
+      <ul>
+        <li>Seed tabanlı: aynı seed aynı sahneyi üretir; üretim duraklatılıp sürdürülebilir.</li>
+        <li>Karelerin %25'i mantarsız negatif örnektir.</li>
+        <li>Kamera yüksekliği, eğim ve bitki yoğunluğu ayarlanabilir.</li>
+        <li>1.000 kare M3'te <b>66,5 saniyede</b> üretilir (~15 kare/sn).</li>
+      </ul>
+      <div class="note"><b>QA.</b> 1.100 farklı sahne seed'i ve tüm kutuların maskeyle eşleştiği doğrulandı. Örtülme testi: açıkta 670, alfa kesimli örtücü arkasında 412, arazi altında 0 görünür piksel.</div>
+    </div>
+  </div>
+  <table>
+    <tr><th>Veri seti</th><th>Amaç</th><th class="n">Kare</th><th class="n">Train / val / test</th><th>Sınıf</th></tr>
+    <tr><td>pilot-100</td><td>Hattın doğrulanması</td><td class="n">100</td><td class="n">80 / 10 / 10</td><td>mantar</td></tr>
+    <tr><td>dataset-1000</td><td>Tek sınıflı dedektör</td><td class="n">1.000</td><td class="n">800 / 100 / 100</td><td>mantar (3.981 kutu)</td></tr>
+    <tr><td>dataset-2cls-1000</td><td>İki sınıflı dedektör</td><td class="n">1.000</td><td class="n">800 / 100 / 100</td><td>mantar, diğer mantar</td></tr>
+    <tr><td>dataset-2cls-close</td><td>Yakın bakış irtifası (0,45–1,4 m)</td><td class="n">700</td><td class="n">560 / 70 / 70</td><td>mantar, diğer mantar</td></tr>
+    <tr><td>dataset-2cls-species</td><td>Her karede 1–6 hedef dışı tür</td><td class="n">400</td><td class="n">320 / 40 / 40</td><td>mantar, diğer mantar</td></tr>
+    <tr><td>casir-aerial</td><td>Üstten çaşır segmentasyonu (12 tohum)</td><td class="n">192</td><td class="n">128 / 32 / 32</td><td>çaşır maskesi</td></tr>
+  </table>
+</section>
+
+<!-- ============ 6. MODEL PERFORMANSI ============ -->
+<section class="page">
+  <div class="sec"><div class="n">06</div><div class="t"><small>Ölçülen sonuçlar</small><h2>Model performansları</h2></div></div>
+  <h3>Mantar dedektörü: YOLO11n → YOLO26n → YOLO26n (2 sınıf)</h3>
+  <figure><img src="charts/yolo_compare.png" alt=""><figcaption><b>Şekil 7.</b> Test seti sonuçları (640 px). YOLO11n değerleri aynı koşullarda ölçülmüştür.</figcaption></figure>
+  <table>
+    <tr><th>Model</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">mAP50</th><th class="n">mAP50-95</th><th>Not</th></tr>
+    <tr><td>YOLO11n (tek sınıf)</td><td class="n">0,914</td><td class="n">0,684</td><td class="n">0,750</td><td class="n">0,452</td><td>İlk temel model</td></tr>
+    <tr><td>YOLO26n (tek sınıf)</td><td class="n">0,833</td><td class="n">0,701</td><td class="n">0,747</td><td class="n">0,525</td><td>Daha iyi yerelleştirme</td></tr>
+    <tr class="hl"><td>YOLO26n (2 sınıf) · çaşır</td><td class="n">0,917</td><td class="n">0,824</td><td class="n">0,865</td><td class="n">0,733</td><td rowspan="2">Hedef dışı türler hard negative; önceki modelden ince ayar</td></tr>
+    <tr class="hl"><td>YOLO26n (2 sınıf) · diğer</td><td class="n">0,831</td><td class="n">0,799</td><td class="n">0,857</td><td class="n">0,671</td></tr>
+  </table>
+  <div class="grid2-1">
+    <figure><img src="charts/train_curves.png" alt=""><figcaption><b>Şekil 8.</b> 16 epoch boyunca doğrulama mAP50-95.</figcaption></figure>
+    <div>
+      <p><b>Ne değişti?</b> Hedef dışı türleri ayrı sınıf olarak eklemek ve dronun yakın bakış açısından çekilmiş kareleri veri setine katmak, çaşır sınıfında recall'u 0,70'ten 0,82'ye, mAP50-95'i 0,53'ten 0,73'e çıkardı.</p>
+      <p><b>MLX dönüşümü.</b> PyTorch ağırlığı MLX'e çevrildi. 24 test karesindeki 103 tespitin tamamı eşleşti; skor farkı ~0, ortalama merkez kayması 0,12 px.</p>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  <h3 style="margin-top:0">Tür sınıflandırıcı (MLX, 64 px kırpıntı, 7 sınıf)</h3>
+  <div class="grid2-1">
+    <figure><img src="charts/species_recall.png" alt=""><figcaption><b>Şekil 9.</b> Test seti sınıf başına recall (936 kırpıntı).</figcaption></figure>
+    <table>
+      <tr><th>Metrik (test)</th><th class="n">Değer</th></tr>
+      <tr><td>Doğruluk</td><td class="n">%97,1</td></tr>
+      <tr><td>Dengeli doğruluk</td><td class="n">%96,3</td></tr>
+      <tr><td>Çaşır / diğer ayrımı</td><td class="n">%97,6</td></tr>
+      <tr><td>Mantarın korunması</td><td class="n">%99,8</td></tr>
+      <tr><td>Arka plan reddi</td><td class="n">%99,0</td></tr>
+    </table>
+  </div>
+  <p>Sınıflandırıcı, YOLO'nun bulduğu adayların yakından çekilmiş kırpıntılarında çalışır. "Arka plan" sınıfı çiçek, taş, tezek ve yaprak gibi yanlış kutuları eler.</p>
+
+  <h3>Çaşır segmentasyonu (MLX, 256 × 256 üstten kare)</h3>
+  <div class="grid2-1">
+    <table>
+      <tr><th>Bölüm</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">F2</th><th class="n">IoU</th></tr>
+      <tr><td>Doğrulama (32 kare)</td><td class="n">0,577</td><td class="n">0,902</td><td class="n">0,811</td><td class="n">0,543</td></tr>
+      <tr class="hl"><td>Test (32 kare, yeni tohumlar)</td><td class="n">0,525</td><td class="n">0,915</td><td class="n">0,797</td><td class="n">0,500</td></tr>
+    </table>
+    <div class="note" style="margin-top:1mm">Model bilinçli olarak <b>recall öncelikli</b> (F2) ayarlandı. Bir çaşır öbeğini kaçırmak, çevresindeki mantarları da kaçırmak demektir; fazladan işaretlenen alan ise yalnızca biraz daha uzun tarama demektir.</div>
+  </div>
+
+  <h3>Çalışma zamanı performansı</h3>
+  <div class="grid2">
+    <figure><img src="charts/latency.png" alt=""><figcaption><b>Şekil 10.</b> Kare başına YOLO çıkarım süresi (Apple M3).</figcaption></figure>
+    <figure><img src="charts/fps.png" alt=""><figcaption><b>Şekil 11.</b> Simülasyon FPS (1600×900, VSync kapalı).</figcaption></figure>
+  </div>
+  <p>MLX'e geçiş, uçuş sırasında çıkarımı PyTorch CPU yoluna göre yaklaşık <b>1,9 kat</b> hızlandırdı (48,0 → 25,3 ms). Aynı entegrasyon testinde YOLO26n + MLX 128 karede 2 onaylı tespit üretti; ikisi de gerçek mantar konumlarıyla eşleşti (hata 0,4 cm ve 11,6 cm). Eski YOLO11n + CPU 0 tespit üretti.</p>
+</section>
+
+<!-- ============ 7. MOBİL ============ -->
+<section class="page">
+  <div class="sec"><div class="n">07</div><div class="t"><small>Sahadaki kullanıcı için</small><h2>Mobil uygulama: ÇAŞIR-AI Companion</h2></div></div>
+  <p>Android uygulaması (Kotlin + Jetpack Compose), PC'deki simülasyonun mobil köprüsüne LAN veya USB üzerinden TCP ile bağlanır. Aşağıdaki görüntüler Android emülatöründe, canlı bir otonom arama sırasında alınmıştır.</p>
+  <div class="phones">
+    <div><div class="phone"><img src="img/mobile/kamera_dron.jpg" alt=""></div><div class="phone-cap"><b>Kamera · Dron (AI)</b>Dronun kamerası, YOLO kutuları ve görev durumu</div></div>
+    <div><div class="phone"><img src="img/mobile/kamera_godot.jpg" alt=""></div><div class="phone-cap"><b>Kamera · Godot ekranı</b>Simülasyonun takip kamerası ve mini harita</div></div>
+    <div><div class="phone"><img src="img/mobile/harita.jpg" alt=""></div><div class="phone-cap"><b>Harita</b>Arazi haritası, dron ve onaylı mantar pinleri</div></div>
+    <div><div class="phone"><img src="img/mobile/liste.jpg" alt=""></div><div class="phone-cap"><b>Liste</b>Koordinat, bölge, gözlem sayısı ve güven</div></div>
+  </div>
+  <h3>Görev kurulumu, rapor ve insan döngüsü</h3>
+  <p>Görev öncesinde harita oluşturucu ile tohum, çaşır bölgesi sayısı, bölge büyüklüğü ve mantar sıklığı seçilir. Görev bitince rapor ekranı onaylı tespitleri, bölge tablosunu ve uçuş istatistiklerini gösterir. Kullanıcı her tespite kamerayla yaklaşıp "mantar / mantar değil" kararı verir. Kararlar görev JSON'una yazılır; böylece YOLO'nun yanlış pozitifleri (taş, çaşır yaprağı) bir sonraki eğitim için zor negatif veri olarak toplanır.</p>
+  <div class="grid2">
+    <figure><img src="img/previews_zones_1_setup.jpg" alt=""><figcaption>Harita oluşturucu: tohum, bölge sayısı ve mantar sıklığı, kuşbakışı önizleme.</figcaption></figure>
+    <figure><img src="img/previews_report_4_report_reviewed.jpg" alt=""><figcaption>Final görev raporu, kullanıcı incelemesinden sonra.</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ 8. SINIRLAR & YOL HARİTASI ============ -->
+<section class="page">
+  <div class="sec"><div class="n">08</div><div class="t"><small>Sırada ne var?</small><h2>Sınırlamalar ve yol haritası</h2></div></div>
+  <h3>Bugünkü sınırlamalar</h3>
+  <ul>
+    <li><b>Tüm modeller sentetik veriyle eğitildi.</b> Raporlanan metrikler simülasyon test setlerine aittir. Gerçek dron görüntüsünde performans henüz ölçülmedi. Alan farkı (sim-to-real) en büyük risktir.</li>
+    <li><b>Çaşır ve mantar modelleri temsilidir.</b> Tür doğrulaması saha fotoğraflarıyla yapılmadı. Sahnedeki şapka ölçüleri gerçek tür ölçüsü değildir; ekolojik dağılım bilimsel bir tahmin değildir.</li>
+    <li><b>Çaşır segmentasyonunun kesinliği orta düzeydedir</b> (~0,52). Recall yüksek tutulduğu için güvenli, ancak tarama alanı daha da daraltılabilir.</li>
+    <li><b>Güvenlik:</b> Sistem yalnızca görüntüye dayalı tür tahmini yapar. <b>Yenilebilirlik kararı için kullanılamaz.</b> Toplanan mantar mutlaka bir uzmana gösterilmelidir.</li>
+  </ul>
+  <h3>Sonraki adımlar</h3>
+  <table>
+    <tr><th style="width:6mm">#</th><th style="width:38%">Adım</th><th>Beklenen çıktı</th></tr>
+    <tr><td>1</td><td>Gerçek saha uçuşları (3–10 m)</td><td>500–1.000 gerçek kare; sentetik + gerçek karma eğitim ve sim-to-real ölçümü.</td></tr>
+    <tr><td>2</td><td>Domain randomization ve görüntü bozulmaları</td><td>Işık, bulanıklık ve sensör gürültüsü çeşitliliğiyle daha dayanıklı modeller.</td></tr>
+    <tr><td>3</td><td>İnsan geri bildirimiyle yeniden eğitim</td><td>Rapor ekranındaki "mantar değil" kararlarından zor negatif veri seti.</td></tr>
+    <tr><td>4</td><td>Uçta çalıştırma</td><td>Modellerin dron bilgisayarına (Jetson / mobil NPU) taşınması, bağlantısız arama.</td></tr>
+    <tr><td>5</td><td>Gerçek dron entegrasyonu</td><td>Görev planlayıcının MAVLink / PX4 ile gerçek uçuş kontrolcüsüne bağlanması.</td></tr>
+    <tr><td>6</td><td>370 türlük genel tanıma modeli</td><td>Colab'da eğitilmiş ConvNeXt-Tiny tür modelinin hattın 3. aşamasına bağlanması.</td></tr>
+  </table>
+
+  <h3>Doğrulama ve tekrarlanabilirlik</h3>
+  <p>Proje her aşama için başsız (headless) Godot testleri içerir: arazi ve collision kabulü, bölge ve tarama planı, çaşır tespit kapsaması, YOLO uçuş testi, yakın sınıflandırma mantığı ve veri seti örtülmesi. Ham ölçümler <code>docs/*.json</code> ve <code>models/*/metrics.json</code> dosyalarındadır. Bu rapordaki grafikler <code>make_charts.py</code>, diyagramlar <code>make_diagrams.py</code> ile üretilmiştir.</p>
+
+  <div class="footer-note">Tüm ekran görüntüleri projenin Godot, Blender ve Android emülatörü çıktılarıdır. Metrikler Apple M3 (16 GB) üzerinde, sentetik test setlerinde ölçülmüştür.</div>
+</section>
+
+</body>
+</html>

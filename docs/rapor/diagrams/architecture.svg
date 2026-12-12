@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b655d"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7d32"/></marker><filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000" flood-opacity="0.10"/></filter></defs>
+<rect width="1000" height="640" rx="14" fill="#f7f9f5"/>
+<rect x="16" y="20" width="968" height="120" rx="12" fill="#ffffff" stroke="#cfd8ce"/>
+<rect x="16" y="20" width="138" height="120" rx="12" fill="#12261a"/>
+<rect x="140" y="20" width="14" height="120" fill="#12261a"/>
+<text x="30" y="78.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="700">İstemciler</text>
+<text x="30" y="96.0" font-size="10" fill="#9fb6a3" text-anchor="start" font-weight="400">kullanıcı arayüzü</text>
+<rect x="16" y="172" width="968" height="132" rx="12" fill="#ffffff" stroke="#cfd8ce"/>
+<rect x="16" y="172" width="138" height="132" rx="12" fill="#12261a"/>
+<rect x="140" y="172" width="14" height="132" fill="#12261a"/>
+<text x="30" y="236.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="700">Godot 4.7</text>
+<text x="30" y="254.0" font-size="10" fill="#9fb6a3" text-anchor="start" font-weight="400">çalışma zamanı · Metal</text>
+<rect x="16" y="342" width="968" height="120" rx="12" fill="#ffffff" stroke="#cfd8ce"/>
+<rect x="16" y="342" width="138" height="120" rx="12" fill="#12261a"/>
+<rect x="140" y="342" width="14" height="120" fill="#12261a"/>
+<text x="30" y="400.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="700">Yapay zekâ</text>
+<text x="30" y="418.0" font-size="10" fill="#9fb6a3" text-anchor="start" font-weight="400">Python · Apple MLX</text>
+<rect x="16" y="500" width="968" height="120" rx="12" fill="#ffffff" stroke="#cfd8ce"/>
+<rect x="16" y="500" width="138" height="120" rx="12" fill="#12261a"/>
+<rect x="140" y="500" width="14" height="120" fill="#12261a"/>
+<text x="30" y="558.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="700">Çevrim dışı</text>
+<text x="30" y="576.0" font-size="10" fill="#9fb6a3" text-anchor="start" font-weight="400">içerik · veri · eğitim</text>
+<g filter="url(#sh)"><rect x="170" y="34" width="250" height="92" rx="9" fill="#fff6f0" stroke="#f3b896" stroke-width="1.4"/></g>
+<rect x="170" y="44" width="4" height="72" rx="2" fill="#f47230"/>
+<text x="184" y="70.8" font-size="13.5" font-weight="700" fill="#1b211c">Harita oluşturucu</text>
+<text x="184" y="89.8" font-size="10.5" fill="#5b655d">seed · bölge sayısı · mantar sıklığı</text>
+<text x="184" y="103.8" font-size="10.5" fill="#5b655d">kuşbakışı bölge önizlemesi</text>
+<g filter="url(#sh)"><rect x="450" y="34" width="250" height="92" rx="9" fill="#fff6f0" stroke="#f3b896" stroke-width="1.4"/></g>
+<rect x="450" y="44" width="4" height="72" rx="2" fill="#f47230"/>
+<text x="464" y="70.8" font-size="13.5" font-weight="700" fill="#1b211c">Görev raporu + inceleme</text>
+<text x="464" y="89.8" font-size="10.5" fill="#5b655d">onaylı tespit, harita, bölge tablosu</text>
+<text x="464" y="103.8" font-size="10.5" fill="#5b655d">kullanıcı: mantar / değil</text>
+<g filter="url(#sh)"><rect x="730" y="34" width="250" height="92" rx="9" fill="#fff6f0" stroke="#f3b896" stroke-width="1.4"/></g>
+<rect x="730" y="44" width="4" height="72" rx="2" fill="#f47230"/>
+<text x="744" y="70.8" font-size="13.5" font-weight="700" fill="#1b211c">Android Companion</text>
+<text x="744" y="89.8" font-size="10.5" fill="#5b655d">Kotlin · Jetpack Compose</text>
+<text x="744" y="103.8" font-size="10.5" fill="#5b655d">Kamera · Harita · Liste</text>
+<g filter="url(#sh)"><rect x="170" y="186" width="146" height="104" rx="9" fill="#ffffff" stroke="#9db59b" stroke-width="1.4"/></g>
+<rect x="170" y="196" width="4" height="84" rx="2" fill="#2f7d32"/>
+<text x="184" y="229.0" font-size="13" font-weight="700" fill="#1b211c">Dünya</text>
+<text x="184" y="247.5" font-size="10" fill="#5b655d">arazi · dere · orman</text>
+<text x="184" y="261.0" font-size="10" fill="#5b655d">77 bitki varlığı</text>
+<g filter="url(#sh)"><rect x="336" y="186" width="146" height="104" rx="9" fill="#ffffff" stroke="#9db59b" stroke-width="1.4"/></g>
+<rect x="336" y="196" width="4" height="84" rx="2" fill="#2f7d32"/>
+<text x="350" y="229.0" font-size="13" font-weight="700" fill="#1b211c">Survey dronu</text>
+<text x="350" y="247.5" font-size="10" fill="#5b655d">uçuş fiziği</text>
+<text x="350" y="261.0" font-size="10" fill="#5b655d">stabilize kamera</text>
+<g filter="url(#sh)"><rect x="502" y="186" width="146" height="104" rx="9" fill="#ffffff" stroke="#9db59b" stroke-width="1.4"/></g>
+<rect x="502" y="196" width="4" height="84" rx="2" fill="#2f7d32"/>
+<text x="516" y="229.0" font-size="13" font-weight="700" fill="#1b211c">Görev planlayıcı</text>
+<text x="516" y="247.5" font-size="10" fill="#5b655d">bölge · şerit</text>
+<text x="516" y="261.0" font-size="10" fill="#5b655d">yakın inceleme</text>
+<g filter="url(#sh)"><rect x="668" y="186" width="146" height="104" rx="9" fill="#ffffff" stroke="#9db59b" stroke-width="1.4"/></g>
+<rect x="668" y="196" width="4" height="84" rx="2" fill="#2f7d32"/>
+<text x="682" y="229.0" font-size="13" font-weight="700" fill="#1b211c">YOLO worker</text>
+<text x="682" y="247.5" font-size="10" fill="#5b655d">640 px kare</text>
+<text x="682" y="261.0" font-size="10" fill="#5b655d">araziye izdüşüm</text>
+<g filter="url(#sh)"><rect x="834" y="186" width="146" height="104" rx="9" fill="#ffffff" stroke="#9db59b" stroke-width="1.4"/></g>
+<rect x="834" y="196" width="4" height="84" rx="2" fill="#2f7d32"/>
+<text x="848" y="229.0" font-size="13" font-weight="700" fill="#1b211c">Mobil köprü</text>
+<text x="848" y="247.5" font-size="10" fill="#5b655d">TCP sunucu</text>
+<text x="848" y="261.0" font-size="10" fill="#5b655d">JPEG + JSON</text>
+<line x1="318" y1="238" x2="334" y2="238" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="484" y1="238" x2="500" y2="238" stroke="#5b655d" stroke-width="1.6" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<line x1="650" y1="238" x2="666" y2="238" stroke="#5b655d" stroke-width="1.6" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<line x1="816" y1="238" x2="832" y2="238" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<g filter="url(#sh)"><rect x="336" y="356" width="200" height="92" rx="9" fill="#f2f7fe" stroke="#9cc2ee" stroke-width="1.4"/></g>
+<rect x="336" y="366" width="4" height="72" rx="2" fill="#257de0"/>
+<text x="350" y="392.8" font-size="13.5" font-weight="700" fill="#1b211c">Çaşır segmentasyonu</text>
+<text x="350" y="411.8" font-size="10.5" fill="#5b655d">MLX · 256×256 üstten kare</text>
+<text x="350" y="425.8" font-size="10.5" fill="#5b655d">yedek: renk eşiği yöntemi</text>
+<g filter="url(#sh)"><rect x="558" y="356" width="200" height="92" rx="9" fill="#f2f7fe" stroke="#9cc2ee" stroke-width="1.4"/></g>
+<rect x="558" y="366" width="4" height="72" rx="2" fill="#257de0"/>
+<text x="572" y="392.8" font-size="13.5" font-weight="700" fill="#1b211c">Mantar dedektörü</text>
+<text x="572" y="411.8" font-size="10.5" fill="#5b655d">YOLO26n · 2 sınıf</text>
+<text x="572" y="425.8" font-size="10.5" fill="#5b655d">PyTorch → MLX (parity ✓)</text>
+<g filter="url(#sh)"><rect x="780" y="356" width="200" height="92" rx="9" fill="#f2f7fe" stroke="#9cc2ee" stroke-width="1.4"/></g>
+<rect x="780" y="366" width="4" height="72" rx="2" fill="#257de0"/>
+<text x="794" y="392.8" font-size="13.5" font-weight="700" fill="#1b211c">Tür sınıflandırıcı</text>
+<text x="794" y="411.8" font-size="10.5" fill="#5b655d">MLX · 64 px kırpıntı</text>
+<text x="794" y="425.8" font-size="10.5" fill="#5b655d">7 sınıf · yakın bakışta</text>
+<g filter="url(#sh)"><rect x="170" y="514" width="180" height="92" rx="9" fill="#effaf6" stroke="#98d8c6" stroke-width="1.4"/></g>
+<rect x="170" y="524" width="4" height="72" rx="2" fill="#00b894"/>
+<text x="184" y="550.8" font-size="13.5" font-weight="700" fill="#1b211c">Blender 5.3</text>
+<text x="184" y="569.8" font-size="10.5" fill="#5b655d">MCP · Geometry Nodes</text>
+<text x="184" y="583.8" font-size="10.5" fill="#5b655d">GLB · PBR dokular</text>
+<g filter="url(#sh)"><rect x="380" y="514" width="180" height="92" rx="9" fill="#effaf6" stroke="#98d8c6" stroke-width="1.4"/></g>
+<rect x="380" y="524" width="4" height="72" rx="2" fill="#00b894"/>
+<text x="394" y="550.8" font-size="13.5" font-weight="700" fill="#1b211c">Dataset Studio</text>
+<text x="394" y="569.8" font-size="10.5" fill="#5b655d">RGB + instance maske</text>
+<text x="394" y="583.8" font-size="10.5" fill="#5b655d">YOLO etiketi · seed</text>
+<g filter="url(#sh)"><rect x="590" y="514" width="180" height="92" rx="9" fill="#effaf6" stroke="#98d8c6" stroke-width="1.4"/></g>
+<rect x="590" y="524" width="4" height="72" rx="2" fill="#00b894"/>
+<text x="604" y="550.8" font-size="13.5" font-weight="700" fill="#1b211c">Eğitim</text>
+<text x="604" y="569.8" font-size="10.5" fill="#5b655d">Ultralytics (MPS)</text>
+<text x="604" y="583.8" font-size="10.5" fill="#5b655d">MLX eğitim betikleri</text>
+<g filter="url(#sh)"><rect x="800" y="514" width="180" height="92" rx="9" fill="#effaf6" stroke="#98d8c6" stroke-width="1.4"/></g>
+<rect x="800" y="524" width="4" height="72" rx="2" fill="#00b894"/>
+<text x="814" y="550.8" font-size="13.5" font-weight="700" fill="#1b211c">Ağırlıklar</text>
+<text x="814" y="569.8" font-size="10.5" fill="#5b655d">best.npz</text>
+<text x="814" y="583.8" font-size="10.5" fill="#5b655d">best.safetensors</text>
+<line x1="352" y1="560" x2="378" y2="560" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="562" y1="560" x2="588" y2="560" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="772" y1="560" x2="798" y2="560" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="243" y1="126" x2="243" y2="184" stroke="#f47230" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="250" y="160" font-size="10" fill="#5b655d" text-anchor="start" font-weight="400">yeni dünya</text>
+<line x1="575" y1="184" x2="575" y2="128" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="583" y="160" font-size="10" fill="#5b655d" text-anchor="start" font-weight="400">görev JSON</text>
+<line x1="907" y1="184" x2="907" y2="128" stroke="#5b655d" stroke-width="1.6" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="915" y="160" font-size="10" fill="#5b655d" text-anchor="start" font-weight="400">TCP :4242</text>
+<line x1="741" y1="292" x2="741" y2="354" stroke="#5b655d" stroke-width="1.6" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="749" y="328" font-size="10" fill="#5b655d" text-anchor="start" font-weight="400">stdin/stdout</text>
+<line x1="262" y1="512" x2="262" y2="292" stroke="#00b894" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="270" y="470" font-size="10" fill="#5b655d" text-anchor="start" font-weight="400">GLB</text>
+<text x="270" y="484" font-size="10" fill="#5b655d" text-anchor="start" font-weight="400">varlıklar</text>
+<line x1="890" y1="512" x2="890" y2="450" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="898" y="486" font-size="10" fill="#5b655d" text-anchor="start" font-weight="400">model dosyaları</text>
+</svg>

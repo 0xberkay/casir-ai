@@ -1,0 +1,89 @@
+{
+  "adapter": "Apple M3 (Apple9)",
+  "driver": "metal",
+  "presets": {
+    "ground": {
+      "avg_fps": 51.5,
+      "avg_frame_ms": 19.43,
+      "draw_calls": 1121.0,
+      "frames": 258,
+      "p95_frame_ms": 19.44,
+      "p99_frame_ms": 19.44,
+      "primitives": 1151564.0,
+      "static_mem_mb": 224.8,
+      "video_mem_mb": 719.1
+    },
+    "oblique": {
+      "avg_fps": 54.4,
+      "avg_frame_ms": 18.38,
+      "draw_calls": 920.0,
+      "frames": 272,
+      "p95_frame_ms": 18.52,
+      "p99_frame_ms": 18.52,
+      "primitives": 794796.0,
+      "static_mem_mb": 224.9,
+      "video_mem_mb": 719.1
+    },
+    "topdown": {
+      "avg_fps": 91.1,
+      "avg_frame_ms": 10.97,
+      "draw_calls": 712.0,
+      "frames": 456,
+      "p95_frame_ms": 11.11,
+      "p99_frame_ms": 11.11,
+      "primitives": 653489.0,
+      "static_mem_mb": 224.9,
+      "video_mem_mb": 719.1
+    },
+    "vista": {
+      "avg_fps": 71.1,
+      "avg_frame_ms": 14.06,
+      "draw_calls": 855.0,
+      "frames": 356,
+      "p95_frame_ms": 14.29,
+      "p99_frame_ms": 14.29,
+      "primitives": 907125.0,
+      "static_mem_mb": 224.9,
+      "video_mem_mb": 719.1
+    }
+  },
+  "registry": {
+    "mushrooms": 1719,
+    "plants": 2781
+  },
+  "renderer": "forward_plus",
+  "scatter": {
+    "casir_dry_root_remnant": 326,
+    "casir_dry_stalk": 565,
+    "casir_flowering": 694,
+    "casir_fruiting": 403,
+    "casir_young_rosette": 793,
+    "clusters": 516,
+    "dry_branches_medium_01_a": 147,
+    "dry_branches_medium_01_b": 153,
+    "g_far_grass_medium_01_tall_a_LOD0": 9286,
+    "g_far_grass_medium_02_a": 9139,
+    "g_near_grass_medium_01_mid_b_LOD0": 6329,
+    "g_near_grass_medium_01_small_b_LOD0": 18581,
+    "g_near_grass_medium_01_tall_a_LOD0": 34208,
+    "g_near_grass_medium_01_tall_b_LOD0": 31275,
+    "g_near_grass_medium_01_tall_c_LOD0": 27704,
+    "g_near_grass_medium_02_a": 27913,
+    "g_near_grass_medium_02_c": 9248,
+    "generation_ms": 4115,
+    "multimesh_nodes": 6227,
+    "mushroom_adult": 501,
+    "mushroom_cluster": 251,
+    "mushroom_irregular": 263,
+    "mushroom_old": 272,
+    "mushroom_young": 432,
+    "mushrooms": 1719,
+    "rock_0": 106,
+    "rock_1": 53,
+    "rock_2": 25,
+    "rock_3": 8,
+    "rock_4": 220
+  },
+  "vsync": "disabled",
+  "window": "(1600, 900)"
+}

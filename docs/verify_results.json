@@ -1,0 +1,151 @@
+{
+  "PASS": true,
+  "camera_clamp_clearance_m": 0.12,
+  "features": {
+    "mid_bed_below_water_m": 0.36,
+    "registry_items_in_water": 0,
+    "rock_outcrop_cells": 354,
+    "rocky_boulders": 127,
+    "stream_length_m": 317.5,
+    "stream_stones": 954,
+    "water_level_monotonic": true
+  },
+  "first_mushroom": [
+    51.7747764587402,
+    37.7934150695801,
+    -57.5021133422852
+  ],
+  "mushroom_cap_cm_range": [
+    3.5,
+    18.7
+  ],
+  "physics_bodies_under_vegetation": 0,
+  "preset_ground_above_ground_m": 0.35,
+  "preset_oblique_above_ground_m": 24.0,
+  "preset_topdown_above_ground_m": 45.0,
+  "preset_vista_above_ground_m": 14.0,
+  "raycast": {
+    "hits": 200,
+    "max_abs_error_m": 0.0148,
+    "samples": 200
+  },
+  "registry_counts": {
+    "dung:cow_dry": 24,
+    "dung:cow_fresh": 15,
+    "dung:pellets": 15,
+    "mushroom:adult": 241,
+    "mushroom:cluster": 117,
+    "mushroom:irregular": 139,
+    "mushroom:old": 139,
+    "mushroom:young": 231,
+    "other_mushroom:aged": 93,
+    "other_mushroom:damaged": 30,
+    "other_mushroom:mature": 139,
+    "other_mushroom:young": 83,
+    "plant:casir_dry_root_remnant": 289,
+    "plant:casir_dry_stalk": 526,
+    "plant:casir_flowering": 2828,
+    "plant:casir_fruiting": 368,
+    "plant:casir_young_rosette": 801,
+    "tree:juniper": 113,
+    "tree:pine": 525,
+    "tree:pine_young": 229,
+    "tree:poplar": 170,
+    "tree:willow": 16
+  },
+  "scatter_stats": {
+    "casir_dry_root_remnant": 289,
+    "casir_dry_stalk": 526,
+    "casir_extra_bloom": 2202,
+    "casir_flowering": 2828,
+    "casir_fruiting": 368,
+    "casir_young_rosette": 801,
+    "clusters": 498,
+    "dung": 54,
+    "dung_cow_dry": 24,
+    "dung_cow_fresh": 15,
+    "dung_mushrooms": 52,
+    "dung_pellets": 15,
+    "generation_ms": 1180,
+    "habitat_range": {
+      "moisture": [
+        0.0703621581196785,
+        0.367392987012863
+      ],
+      "nitrogen": [
+        0.0,
+        0.144878849387169
+      ],
+      "vegetation": [
+        0.0,
+        0.856372892856598
+      ]
+    },
+    "multimesh_nodes": 2112,
+    "mushroom_adult": 241,
+    "mushroom_cluster": 117,
+    "mushroom_irregular": 139,
+    "mushroom_old": 139,
+    "mushroom_young": 231,
+    "mushrooms": 867,
+    "om_clitocybe_rivulosa_aged": 41,
+    "om_clitocybe_rivulosa_damaged": 15,
+    "om_clitocybe_rivulosa_mature": 70,
+    "om_clitocybe_rivulosa_young": 45,
+    "om_entoloma_sericeum_aged": 13,
+    "om_entoloma_sericeum_damaged": 9,
+    "om_entoloma_sericeum_mature": 13,
+    "om_entoloma_sericeum_young": 12,
+    "om_hygrocybe_conica_aged": 11,
+    "om_hygrocybe_conica_damaged": 2,
+    "om_hygrocybe_conica_mature": 8,
+    "om_hygrocybe_conica_young": 4,
+    "om_lycoperdon_pratense_aged": 27,
+    "om_lycoperdon_pratense_mature": 41,
+    "om_lycoperdon_pratense_young": 18,
+    "om_melanoleuca_cognata_aged": 1,
+    "om_melanoleuca_cognata_damaged": 4,
+    "om_melanoleuca_cognata_mature": 7,
+    "om_melanoleuca_cognata_young": 4,
+    "other_mushroom_species": {
+      "clitocybe_rivulosa": 171,
+      "entoloma_sericeum": 47,
+      "hygrocybe_conica": 25,
+      "lycoperdon_pratense": 86,
+      "melanoleuca_cognata": 16
+    },
+    "other_mushrooms": 345,
+    "rock_0": 555,
+    "rock_1": 247,
+    "rock_2": 69,
+    "rock_3": 23,
+    "rock_4": 968,
+    "rocky_boulders": 127,
+    "stream_stones": 954
+  },
+  "terrain": {
+    "depth": 501,
+    "h_max": 51.8270578303613,
+    "h_min": 0.0,
+    "slope_max_deg": 31.0700164887822,
+    "width": 501
+  },
+  "trail": {
+    "dung": 54,
+    "mushroom_density_near_dung_vs_map": 69.6,
+    "mushrooms_from_dung": 52,
+    "trail_texels_bare": 3246,
+    "trails": 1
+  },
+  "trees": {
+    "by_species": {
+      "juniper": 113,
+      "pine": 525,
+      "pine_young": 229,
+      "poplar": 170,
+      "willow": 16
+    },
+    "in_water_or_on_trail": 0,
+    "registry": 1053
+  }
+}

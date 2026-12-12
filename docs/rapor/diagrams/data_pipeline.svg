@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b655d"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7d32"/></marker><filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000" flood-opacity="0.10"/></filter></defs>
+<rect width="1000" height="210" rx="14" fill="#f7f9f5"/>
+<g filter="url(#sh)"><rect x="22" y="34" width="170" height="92" rx="9" fill="#effaf6" stroke="#98d8c6" stroke-width="1.4"/></g>
+<rect x="22" y="44" width="4" height="72" rx="2" fill="#00b894"/>
+<text x="36" y="71.0" font-size="13" font-weight="700" fill="#1b211c">Sahne seed</text>
+<text x="36" y="89.5" font-size="10" fill="#5b655d">veri seti seed + sıra</text>
+<text x="36" y="103.0" font-size="10" fill="#5b655d">kamera, ışık, yoğunluk</text>
+<line x1="194" y1="80" x2="216" y2="80" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<g filter="url(#sh)"><rect x="218" y="34" width="170" height="92" rx="9" fill="#ffffff" stroke="#9db59b" stroke-width="1.4"/></g>
+<rect x="218" y="44" width="4" height="72" rx="2" fill="#2f7d32"/>
+<text x="232" y="71.0" font-size="13" font-weight="700" fill="#1b211c">RGB SubViewport</text>
+<text x="232" y="89.5" font-size="10" fill="#5b655d">640×640 JPEG</text>
+<text x="232" y="103.0" font-size="10" fill="#5b655d">rüzgâr/su zamanı sabit</text>
+<line x1="390" y1="80" x2="412" y2="80" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<g filter="url(#sh)"><rect x="414" y="34" width="170" height="92" rx="9" fill="#ffffff" stroke="#9db59b" stroke-width="1.4"/></g>
+<rect x="414" y="44" width="4" height="72" rx="2" fill="#2f7d32"/>
+<text x="428" y="71.0" font-size="13" font-weight="700" fill="#1b211c">Maske SubViewport</text>
+<text x="428" y="89.5" font-size="10" fill="#5b655d">kayıpsız instance PNG</text>
+<text x="428" y="103.0" font-size="10" fill="#5b655d">mantar başına tek renk</text>
+<line x1="586" y1="80" x2="608" y2="80" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<g filter="url(#sh)"><rect x="610" y="34" width="170" height="92" rx="9" fill="#f2f7fe" stroke="#9cc2ee" stroke-width="1.4"/></g>
+<rect x="610" y="44" width="4" height="72" rx="2" fill="#257de0"/>
+<text x="624" y="71.0" font-size="13" font-weight="700" fill="#1b211c">Kutu hesabı</text>
+<text x="624" y="89.5" font-size="10" fill="#5b655d">görünür piksellerden</text>
+<text x="624" y="103.0" font-size="10" fill="#5b655d">örtülen → etiket yok</text>
+<line x1="782" y1="80" x2="804" y2="80" stroke="#5b655d" stroke-width="1.6" marker-end="url(#ah)"/>
+<g filter="url(#sh)"><rect x="806" y="34" width="170" height="92" rx="9" fill="#fff6f0" stroke="#f3b896" stroke-width="1.4"/></g>
+<rect x="806" y="44" width="4" height="72" rx="2" fill="#f47230"/>
+<text x="820" y="71.0" font-size="13" font-weight="700" fill="#1b211c">QA denetimi</text>
+<text x="820" y="89.5" font-size="10" fill="#5b655d">verify_dataset.py</text>
+<text x="820" y="103.0" font-size="10" fill="#5b655d">kutu ↔ maske eşleşmesi</text>
+<rect x="22" y="150" width="170" height="30" rx="6" fill="#fff" stroke="#cfd8ce"/>
+<text x="107" y="170" font-size="10.5" fill="#1b211c" text-anchor="middle" font-weight="400">images/*.jpg</text>
+<rect x="218" y="150" width="170" height="30" rx="6" fill="#fff" stroke="#cfd8ce"/>
+<text x="303" y="170" font-size="10.5" fill="#1b211c" text-anchor="middle" font-weight="400">masks/*.png</text>
+<rect x="414" y="150" width="170" height="30" rx="6" fill="#fff" stroke="#cfd8ce"/>
+<text x="499" y="170" font-size="10.5" fill="#1b211c" text-anchor="middle" font-weight="400">labels/*.txt (YOLO)</text>
+<rect x="610" y="150" width="170" height="30" rx="6" fill="#fff" stroke="#cfd8ce"/>
+<text x="695" y="170" font-size="10.5" fill="#1b211c" text-anchor="middle" font-weight="400">samples/*.json (meta)</text>
+<rect x="806" y="150" width="170" height="30" rx="6" fill="#fff" stroke="#cfd8ce"/>
+<text x="891" y="170" font-size="10.5" fill="#1b211c" text-anchor="middle" font-weight="400">dataset.yaml</text>
+<text x="22" y="200" font-size="10" fill="#5b655d" text-anchor="start" font-weight="400">Çıktı dosyaları · 1.000 kare M3'te 66,5 sn · %25 negatif kare · tekrarlanabilir (aynı seed → aynı kare)</text>
+</svg>

@@ -1,0 +1,145 @@
+{
+  "adapter": "Apple M3 (Apple9)",
+  "driver": "metal",
+  "eco_settings": {
+    "density": 1.0,
+    "distance": 1.0,
+    "seed": 8261,
+    "stones": 1.0
+  },
+  "ecosystem": {
+    "acantholimon": 334,
+    "achillea": 2097,
+    "active_batches": 670,
+    "artemisia": 1309,
+    "astragalus": 989,
+    "branch": 352,
+    "centaurea": 1119,
+    "chunks": 484,
+    "colliders": 128,
+    "dry_tuft": 5617,
+    "festuca": 37253,
+    "generation_ms": 3068,
+    "partial_cover": 491,
+    "poa": 6797,
+    "rheum": 207,
+    "rock": 71,
+    "rosa": 55,
+    "stone": 1806,
+    "thymus": 3033,
+    "trifolium": 1167,
+    "variants": 77,
+    "verbascum": 307,
+    "wild_dry": 3024
+  },
+  "presets": {
+    "aerial_10m": {
+      "avg_fps": 31.6,
+      "avg_frame_ms": 31.62,
+      "draw_calls": 1368.0,
+      "frames": 158,
+      "p95_frame_ms": 37.75,
+      "p99_frame_ms": 40.93,
+      "primitives": 1954141.0,
+      "static_mem_mb": 170.4,
+      "video_mem_mb": 696.5
+    },
+    "close_rheum": {
+      "avg_fps": 36.3,
+      "avg_frame_ms": 27.53,
+      "draw_calls": 971.0,
+      "frames": 181,
+      "p95_frame_ms": 33.35,
+      "p99_frame_ms": 35.9,
+      "primitives": 1773762.0,
+      "static_mem_mb": 170.6,
+      "video_mem_mb": 696.5
+    },
+    "ground_1_7m": {
+      "avg_fps": 23.7,
+      "avg_frame_ms": 42.18,
+      "draw_calls": 1377.0,
+      "frames": 118,
+      "p95_frame_ms": 51.32,
+      "p99_frame_ms": 54.78,
+      "primitives": 3406259.0,
+      "static_mem_mb": 170.4,
+      "video_mem_mb": 696.5
+    },
+    "panorama": {
+      "avg_fps": 24.6,
+      "avg_frame_ms": 40.6,
+      "draw_calls": 1371.0,
+      "frames": 123,
+      "p95_frame_ms": 53.55,
+      "p99_frame_ms": 66.05,
+      "primitives": 1347734.0,
+      "static_mem_mb": 169.6,
+      "video_mem_mb": 696.4
+    },
+    "vertical_3m": {
+      "avg_fps": 30.1,
+      "avg_frame_ms": 33.22,
+      "draw_calls": 915.0,
+      "frames": 150,
+      "p95_frame_ms": 40.63,
+      "p99_frame_ms": 44.62,
+      "primitives": 2428528.0,
+      "static_mem_mb": 170.5,
+      "video_mem_mb": 696.5
+    },
+    "vertical_5m": {
+      "avg_fps": 30.9,
+      "avg_frame_ms": 32.4,
+      "draw_calls": 902.0,
+      "frames": 154,
+      "p95_frame_ms": 40.21,
+      "p99_frame_ms": 42.71,
+      "primitives": 2779290.0,
+      "static_mem_mb": 170.5,
+      "video_mem_mb": 696.5
+    }
+  },
+  "registry": {
+    "mushrooms": 1796,
+    "plants": 2767
+  },
+  "renderer": "forward_plus",
+  "scatter": {
+    "casir_dry_root_remnant": 317,
+    "casir_dry_stalk": 556,
+    "casir_flowering": 647,
+    "casir_fruiting": 391,
+    "casir_young_rosette": 856,
+    "clusters": 505,
+    "generation_ms": 762,
+    "multimesh_nodes": 2142,
+    "mushroom_adult": 538,
+    "mushroom_cluster": 255,
+    "mushroom_irregular": 287,
+    "mushroom_old": 282,
+    "mushroom_young": 434,
+    "mushrooms": 1796,
+    "rock_0": 539,
+    "rock_1": 242,
+    "rock_2": 74,
+    "rock_3": 21,
+    "rock_4": 974,
+    "rocky_boulders": 128,
+    "stream_stones": 954
+  },
+  "vsync": "disabled",
+  "window": [
+    1600,
+    900
+  ],
+  "peak_rss_bytes": 470679552,
+  "peak_footprint_bytes": 1239516528,
+  "system": {
+    "model": "MacBook Pro Mac15,3",
+    "chip": "Apple M3",
+    "ram_gib": 16,
+    "arch": "arm64"
+  },
+  "condition": "Standalone 1600×900 window, VSync disabled, 60 warm-up frames and 5 s per view. Existing Godot editor and separate embedded project window remained active."
+}

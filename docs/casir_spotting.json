@@ -1,0 +1,212 @@
+{
+  "PASS": true,
+  "area_ratio": 0.526985154696388,
+  "mushroom_coverage": 1.0,
+  "row_length_ratio": 0.595798271171592,
+  "zones": [
+    {
+      "area_m2": [
+        268.5,
+        457.75
+      ],
+      "covered": 7,
+      "fallback": false,
+      "mushrooms": 7,
+      "rows_m": [
+        335.1,
+        531.0
+      ],
+      "seed": 1907,
+      "spot_ms": 45.8,
+      "stands": 6,
+      "zone": "Bölge 1 · Batı yamacı"
+    },
+    {
+      "area_m2": [
+        324.75,
+        685.75
+      ],
+      "covered": 9,
+      "fallback": false,
+      "mushrooms": 9,
+      "rows_m": [
+        455.7,
+        786.5
+      ],
+      "seed": 1907,
+      "spot_ms": 36.7,
+      "stands": 10,
+      "zone": "Bölge 2 · Merkez düzlüğü"
+    },
+    {
+      "area_m2": [
+        119.0,
+        303.0
+      ],
+      "covered": 10,
+      "fallback": false,
+      "mushrooms": 10,
+      "rows_m": [
+        142.7,
+        355.1
+      ],
+      "seed": 1907,
+      "spot_ms": 25.6,
+      "stands": 1,
+      "zone": "Bölge 3 · Batı yamacı"
+    },
+    {
+      "area_m2": [
+        280.0,
+        536.5
+      ],
+      "covered": 8,
+      "fallback": false,
+      "mushrooms": 8,
+      "rows_m": [
+        387.6,
+        620.7
+      ],
+      "seed": 1907,
+      "spot_ms": 41.1,
+      "stands": 5,
+      "zone": "Bölge 4 · Güney yamacı"
+    },
+    {
+      "area_m2": [
+        188.0,
+        312.25
+      ],
+      "covered": 4,
+      "fallback": false,
+      "mushrooms": 4,
+      "rows_m": [
+        242.9,
+        366.8
+      ],
+      "seed": 4242,
+      "spot_ms": 35.3,
+      "stands": 2,
+      "zone": "Bölge 1 · Kuzey yamacı"
+    },
+    {
+      "area_m2": [
+        288.0,
+        545.5
+      ],
+      "covered": 11,
+      "fallback": false,
+      "mushrooms": 11,
+      "rows_m": [
+        371.4,
+        628.2
+      ],
+      "seed": 4242,
+      "spot_ms": 40.2,
+      "stands": 3,
+      "zone": "Bölge 2 · Merkez yamacı"
+    },
+    {
+      "area_m2": [
+        157.0,
+        288.0
+      ],
+      "covered": 10,
+      "fallback": false,
+      "mushrooms": 10,
+      "rows_m": [
+        233.9,
+        337.7
+      ],
+      "seed": 4242,
+      "spot_ms": 32.0,
+      "stands": 4,
+      "zone": "Bölge 3 · Merkez yamacı"
+    },
+    {
+      "area_m2": [
+        259.0,
+        455.5
+      ],
+      "covered": 8,
+      "fallback": false,
+      "mushrooms": 8,
+      "rows_m": [
+        348.3,
+        529.6
+      ],
+      "seed": 4242,
+      "spot_ms": 26.5,
+      "stands": 7,
+      "zone": "Bölge 4 · Batı düzlüğü"
+    },
+    {
+      "area_m2": [
+        252.0,
+        470.75
+      ],
+      "covered": 11,
+      "fallback": false,
+      "mushrooms": 11,
+      "rows_m": [
+        329.9,
+        545.6
+      ],
+      "seed": 568018,
+      "spot_ms": 31.2,
+      "stands": 3,
+      "zone": "Bölge 1 · Merkez eteği"
+    },
+    {
+      "area_m2": [
+        243.5,
+        366.0
+      ],
+      "covered": 6,
+      "fallback": false,
+      "mushrooms": 6,
+      "rows_m": [
+        296.8,
+        426.6
+      ],
+      "seed": 568018,
+      "spot_ms": 40.8,
+      "stands": 5,
+      "zone": "Bölge 2 · Batı yamacı"
+    },
+    {
+      "area_m2": [
+        230.5,
+        588.25
+      ],
+      "covered": 4,
+      "fallback": false,
+      "mushrooms": 4,
+      "rows_m": [
+        307.9,
+        683.2
+      ],
+      "seed": 568018,
+      "spot_ms": 28.3,
+      "stands": 3,
+      "zone": "Bölge 3 · Merkez yamacı"
+    },
+    {
+      "area_m2": [
+        238.5,
+        396.5
+      ],
+      "covered": 9,
+      "fallback": false,
+      "mushrooms": 9,
+      "rows_m": [
+        283.5,
+        459.2
+      ],
+      "seed": 568018,
+      "spot_ms": 35.6,
+      "stands": 5,
+      "zone": "Bölge 4 · Güneybatı düzlüğü"
+    }
+  ]
+}
