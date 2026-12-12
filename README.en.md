@@ -297,6 +297,46 @@ datasets/    Synthetic dataset outputs (not in repo, gitignored)
 previews/    Generated screenshots (not in repo, gitignored)
 ```
 
+## Plant and species gallery
+
+Çaşır plant and pasture flora close-ups; field views of the non-target mushroom species. All images are from the Godot digital twin.
+
+### Çaşır and pasture plants
+
+<table>
+<tr>
+<td align="center"><img src="docs/rapor/img/previews_erzurum_godot_close_casir.jpg" width="430" alt="Çaşır plant"/><br/><b>Çaşır</b> (<i>Prangos / Ferula</i>) — flowering stand, close-up</td>
+<td align="center"><img src="docs/img/achillea.jpg" width="430" alt="Achillea plant"/><br/><b>Achillea</b> (yarrow)</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/img/astragalus.jpg" width="430" alt="Astragalus plant"/><br/><b>Astragalus</b> (milkvetch)</td>
+<td align="center"><img src="docs/img/centaurea.jpg" width="430" alt="Centaurea plant"/><br/><b>Centaurea</b> (knapweed)</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/img/rheum.jpg" width="430" alt="Rheum ribes plant"/><br/><b>Rheum ribes</b> (wild rhubarb)</td>
+<td align="center"><img src="docs/img/thymus.jpg" width="430" alt="Thymus plant"/><br/><b>Thymus</b> (thyme)</td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="docs/img/plant.jpg" width="430" alt="Plant close-up"/><br/><b>Plant close-up</b> — Phase 1 scene</td>
+</tr>
+</table>
+
+### Non-target mushroom species
+
+<table>
+<tr>
+<td align="center"><img src="docs/img/melanoleuca_cognata.jpg" width="430" alt="Melanoleuca cognata"/><br/><b><i>Melanoleuca cognata</i></b> — in the field</td>
+<td align="center"><img src="docs/img/lycoperdon_pratense.jpg" width="430" alt="Lycoperdon pratense"/><br/><b><i>Lycoperdon pratense</i></b> — in the field</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/img/entoloma_sericeum.jpg" width="430" alt="Entoloma sericeum"/><br/><b><i>Entoloma sericeum</i></b> — in the field</td>
+<td align="center"><img src="docs/img/hygrocybe_conica.jpg" width="430" alt="Hygrocybe conica"/><br/><b><i>Hygrocybe conica</i></b> — in the field</td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="docs/img/clitocybe_rivulosa.jpg" width="430" alt="Clitocybe rivulosa"/><br/><b><i>Clitocybe rivulosa</i></b> — in the field</td>
+</tr>
+</table>
+
 ## Verification and licences
 
 Headless Godot tests cover every stage: terrain and collision acceptance, zone/scan planning, çaşır spotting coverage, the YOLO flight test, close classification and dataset occlusion. Raw measurements live in `docs/*.json` and `models/*/metrics.json`. Charts are produced by `docs/rapor/make_charts.py`, diagrams by `make_diagrams.py`. All metrics were measured on an Apple M3 (16 GB) on synthetic test sets.

@@ -301,6 +301,46 @@ datasets/    Sentetik veri seti çıktıları (repo dışı, .gitignore'lu)
 previews/    Üretilmiş ekran görüntüleri (repo dışı, .gitignore'lu)
 ```
 
+## Bitki ve tür galerisi
+
+Çağır bitkisi ve yayla florası yakın planları; hedef dışı mantar türlerinin saha görünümleri. Tüm görseller Godot dijital ikizinden alınmıştır.
+
+### Çaşır ve yayla bitkileri
+
+<table>
+<tr>
+<td align="center"><img src="docs/rapor/img/previews_erzurum_godot_close_casir.jpg" width="430" alt="Çağır bitkisi"/><br/><b>Çağır</b> (<i>Prangos / Ferula</i>) — çiçekli öbek, yakın plan</td>
+<td align="center"><img src="docs/img/achillea.jpg" width="430" alt="Achillea bitkisi"/><br/><b>Achillea</b> (civanperçemi)</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/img/astragalus.jpg" width="430" alt="Astragalus bitkisi"/><br/><b>Astragalus</b> (geven)</td>
+<td align="center"><img src="docs/img/centaurea.jpg" width="430" alt="Centaurea bitkisi"/><br/><b>Centaurea</b> (peygamber çiçeği)</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/img/rheum.jpg" width="430" alt="Rheum ribes bitkisi"/><br/><b>Rheum ribes</b> (ışgın)</td>
+<td align="center"><img src="docs/img/thymus.jpg" width="430" alt="Thymus bitkisi"/><br/><b>Thymus</b> (kekik)</td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="docs/img/plant.jpg" width="430" alt="Bitki yakın planı"/><br/><b>Bitki yakın planı</b> — Faz 1 sahnesi</td>
+</tr>
+</table>
+
+### Hedef dışı mantar türleri
+
+<table>
+<tr>
+<td align="center"><img src="docs/img/melanoleuca_cognata.jpg" width="430" alt="Melanoleuca cognata"/><br/><b><i>Melanoleuca cognata</i></b> — saha görünümü</td>
+<td align="center"><img src="docs/img/lycoperdon_pratense.jpg" width="430" alt="Lycoperdon pratense"/><br/><b><i>Lycoperdon pratense</i></b> — saha görünümü</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/img/entoloma_sericeum.jpg" width="430" alt="Entoloma sericeum"/><br/><b><i>Entoloma sericeum</i></b> — saha görünümü</td>
+<td align="center"><img src="docs/img/hygrocybe_conica.jpg" width="430" alt="Hygrocybe conica"/><br/><b><i>Hygrocybe conica</i></b> — saha görünümü</td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="docs/img/clitocybe_rivulosa.jpg" width="430" alt="Clitocybe rivulosa"/><br/><b><i>Clitocybe rivulosa</i></b> — saha görünümü</td>
+</tr>
+</table>
+
 ## Doğrulama ve lisanslar
 
 Her aşama için başsız Godot testleri bulunur: arazi ve collision kabulü, bölge/tarama planı, çaşır tespit kapsaması, YOLO uçuş testi, yakın sınıflandırma ve veri seti örtülmesi. Ham ölçümler `docs/*.json` ve `models/*/metrics.json` dosyalarındadır. Grafikler `docs/rapor/make_charts.py`, diyagramlar `make_diagrams.py` ile üretilmiştir. Tüm metrikler Apple M3 (16 GB) üzerinde, sentetik test setlerinde ölçülmüştür.
