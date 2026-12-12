@@ -1,0 +1,23 @@
+{
+  "width": 501,
+  "depth": 501,
+  "spacing_m": 1.0,
+  "origin_xz": [
+    -250.0,
+    -250.0
+  ],
+  "seed": 1907,
+  "layers_surface": [
+    "lush_grass",
+    "dry_grass",
+    "soil",
+    "gravel"
+  ],
+  "rock": "slope>~25deg (derived)",
+  "coord": "Godot: x=col, z=row, y=height",
+  "h_min": 0.0,
+  "h_max": 51.82705783036132,
+  "slope_max_deg": 31.070016488782162,
+  "slope_p95_deg": 17.436807403254775,
+  "slope_mean_deg": 9.022276253512283
+}

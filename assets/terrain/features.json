@@ -1,0 +1,55 @@
+{
+  "_comment": "Terrain features applied at load time by scripts/environment/terrain_features.gd. Godot units = metres. Stream control points follow a valley found by least-uphill path search on heightmap.r32 (synthetic, not a surveyed watercourse).",
+  "stream": {
+    "name": "dere",
+    "control_points_xz": [[84.0, -34.0], [80.4, -27.6], [76.5, -20.8], [73.0, -14.6], [69.5, -8.3], [65.8, -1.8], [62.1, 5.0], [58.1, 11.0], [52.8, 17.0], [47.0, 23.0], [41.0, 28.3], [35.0, 32.1], [28.8, 36.8], [27.0, 44.0], [27.0, 52.0], [27.0, 59.0], [27.5, 66.0], [27.9, 73.0], [28.0, 80.0], [28.0, 87.0], [27.5, 94.0], [24.3, 100.8], [19.3, 106.3], [14.8, 111.9], [10.7, 118.4], [7.4, 125.0], [5.5, 132.0], [4.4, 139.0], [1.7, 146.0], [-2.9, 152.0], [-7.2, 158.0], [-8.9, 165.0], [-9.0, 172.0], [-9.0, 179.0], [-9.0, 186.0], [-9.0, 193.0], [-9.0, 200.0], [-9.0, 207.0], [-9.0, 214.0], [-9.0, 221.0], [-9.0, 228.0], [-9.0, 235.0], [-9.0, 242.7], [-9.0, 250.0]],
+    "meander_amplitude_m": 2.2,
+    "meander_wavelength_m": 34.0,
+    "half_width_start_m": 0.75,
+    "half_width_end_m": 1.7,
+    "depth_m": 0.38,
+    "water_below_ground_m": 0.4,
+    "bank_slope": 0.5,
+    "riparian_width_m": 9.0
+  },
+  "rocky_areas": [
+    {"name": "taslik_bati", "center_xz": [-40.0, -24.0], "radius_m": 21.0, "outcrop": 0.75, "relief_m": 0.55, "boulder_density": 0.16},
+    {"name": "kaynak_kayaligi", "center_xz": [82.0, -33.0], "radius_m": 11.0, "outcrop": 0.85, "relief_m": 0.45, "boulder_density": 0.2}
+  ],
+  "trails": [
+    {"name": "hayvan_patikasi", "seed": 11, "half_width_m": 0.24, "sink_m": 0.06,
+     "meander_amplitude_m": 1.3, "meander_wavelength_m": 13.0,
+     "dung_per_100m": 9.0, "dung_near_water_mult": 3.0,
+     "control_points_xz": [[-160, 75], [-130, 62], [-100, 50], [-75, 38], [-52, 26], [-30, 16], [-8, 14], [10, 22], [22, 36], [30, 47], [42, 56], [60, 62], [85, 66], [115, 74], [150, 90]]}
+  ],
+  "relief": {
+    "_comment": "Applied first. Height deviation from the map mean is scaled by 'gain', then each area adds a smooth noisy bump (+) or basin (-). Both fade to zero within edge_taper_m of the map border so the Blender backdrop seam is unchanged.",
+    "gain": 1.35,
+    "edge_taper_m": 40.0,
+    "areas": [
+      {"name": "camlik_tepesi", "center_xz": [165.0, -150.0], "radii_m": [85.0, 100.0], "rotation_deg": 20.0, "height_m": 15.0},
+      {"name": "kaynak_tepesi", "center_xz": [92.0, -66.0], "radii_m": [40.0, 32.0], "rotation_deg": -10.0, "height_m": 7.0},
+      {"name": "taslik_sirti", "center_xz": [-42.0, -26.0], "radii_m": [34.0, 22.0], "rotation_deg": 35.0, "height_m": 6.5},
+      {"name": "bati_tepe", "center_xz": [-165.0, -150.0], "radii_m": [70.0, 60.0], "rotation_deg": 0.0, "height_m": 11.0},
+      {"name": "kavaklik_ovasi", "center_xz": [-48.0, 205.0], "radii_m": [36.0, 30.0], "rotation_deg": 10.0, "height_m": -5.0},
+      {"name": "mera_cukuru", "center_xz": [-115.0, 60.0], "radii_m": [45.0, 35.0], "rotation_deg": -20.0, "height_m": -3.5}
+    ]
+  },
+  "forests": [
+    {"name": "camlik", "species": "pine", "center_xz": [168.0, -150.0], "radii_m": [68.0, 82.0], "rotation_deg": 20.0,
+     "spacing_m": 4.3, "row_angle_deg": 20.0, "jitter": 0.3, "young_fraction": 0.18, "litter": 0.95},
+    {"name": "kaynak_camligi", "species": "pine", "center_xz": [96.0, -72.0], "radii_m": [30.0, 23.0], "rotation_deg": -10.0,
+     "spacing_m": 3.7, "row_angle_deg": -10.0, "jitter": 0.35, "young_fraction": 0.5, "litter": 0.85},
+    {"name": "kavaklik", "species": "poplar", "center_xz": [-48.0, 205.0], "radii_m": [24.0, 19.0], "rotation_deg": 10.0,
+     "spacing_m": 3.3, "row_angle_deg": 10.0, "jitter": 0.12, "litter": 0.45},
+    {"name": "ardiclik_bati", "species": "juniper", "center_xz": [-78.0, -48.0], "radii_m": [40.0, 28.0], "rotation_deg": 30.0,
+     "spacing_m": 5.5, "jitter": 0.5, "fill": 0.55, "litter": 0.3},
+    {"name": "ardiclik_tepe", "species": "juniper", "center_xz": [-165.0, -150.0], "radii_m": [50.0, 42.0], "rotation_deg": 0.0,
+     "spacing_m": 6.0, "jitter": 0.5, "fill": 0.5, "litter": 0.3}
+  ],
+  "stream_trees": {
+    "_comment": "Servi kavak rows planted along both banks of the lower stream (village style), ak söğüt on the banks.",
+    "poplar_rows": {"s_from_m": 105.0, "s_to_m": 290.0, "offset_m": 6.5, "spacing_m": 3.8, "gap_probability": 0.15},
+    "willows_per_100m": 6.0
+  }
+}

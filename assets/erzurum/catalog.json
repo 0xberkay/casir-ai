@@ -1,0 +1,579 @@
+{
+  "assets": {
+    "astragalus_01": {
+      "group": "astragalus",
+      "taxon": "Astragalus microcephalus",
+      "width": 0.53,
+      "height": 0.235
+    },
+    "astragalus_02": {
+      "group": "astragalus",
+      "taxon": "Astragalus microcephalus",
+      "width": 0.706,
+      "height": 0.321
+    },
+    "astragalus_03": {
+      "group": "astragalus",
+      "taxon": "Astragalus microcephalus",
+      "width": 0.65,
+      "height": 0.252
+    },
+    "astragalus_04": {
+      "group": "astragalus",
+      "taxon": "Astragalus microcephalus",
+      "width": 0.725,
+      "height": 0.323
+    },
+    "thymus_01": {
+      "group": "thymus",
+      "taxon": "Thymus fallax",
+      "width": 0.31,
+      "height": 0.084
+    },
+    "thymus_02": {
+      "group": "thymus",
+      "taxon": "Thymus fallax",
+      "width": 0.397,
+      "height": 0.142
+    },
+    "thymus_03": {
+      "group": "thymus",
+      "taxon": "Thymus fallax",
+      "width": 0.434,
+      "height": 0.161
+    },
+    "festuca_01": {
+      "group": "festuca",
+      "taxon": "Festuca ovina",
+      "width": 0.561,
+      "height": 0.29
+    },
+    "festuca_02": {
+      "group": "festuca",
+      "taxon": "Festuca ovina",
+      "width": 0.418,
+      "height": 0.206
+    },
+    "festuca_03": {
+      "group": "festuca",
+      "taxon": "Festuca ovina",
+      "width": 0.629,
+      "height": 0.277
+    },
+    "festuca_04": {
+      "group": "festuca",
+      "taxon": "Festuca ovina",
+      "width": 0.483,
+      "height": 0.226
+    },
+    "festuca_05": {
+      "group": "festuca",
+      "taxon": "Festuca ovina",
+      "width": 0.457,
+      "height": 0.215
+    },
+    "festuca_06": {
+      "group": "festuca",
+      "taxon": "Festuca ovina",
+      "width": 0.484,
+      "height": 0.214
+    },
+    "poa_01": {
+      "group": "poa",
+      "taxon": "Poa longifolia",
+      "width": 0.462,
+      "height": 0.298
+    },
+    "poa_02": {
+      "group": "poa",
+      "taxon": "Poa longifolia",
+      "width": 0.601,
+      "height": 0.376
+    },
+    "poa_03": {
+      "group": "poa",
+      "taxon": "Poa longifolia",
+      "width": 0.514,
+      "height": 0.308
+    },
+    "poa_04": {
+      "group": "poa",
+      "taxon": "Poa longifolia",
+      "width": 0.589,
+      "height": 0.339
+    },
+    "poa_05": {
+      "group": "poa",
+      "taxon": "Poa longifolia",
+      "width": 0.629,
+      "height": 0.416
+    },
+    "artemisia_01": {
+      "group": "artemisia",
+      "taxon": "Artemisia austriaca",
+      "width": 0.411,
+      "height": 0.381
+    },
+    "artemisia_02": {
+      "group": "artemisia",
+      "taxon": "Artemisia austriaca",
+      "width": 0.329,
+      "height": 0.267
+    },
+    "artemisia_03": {
+      "group": "artemisia",
+      "taxon": "Artemisia austriaca",
+      "width": 0.348,
+      "height": 0.332
+    },
+    "artemisia_04": {
+      "group": "artemisia",
+      "taxon": "Artemisia austriaca",
+      "width": 0.415,
+      "height": 0.34
+    },
+    "acantholimon_01": {
+      "group": "acantholimon",
+      "taxon": "Acantholimon spp.",
+      "width": 0.576,
+      "height": 0.194
+    },
+    "acantholimon_02": {
+      "group": "acantholimon",
+      "taxon": "Acantholimon spp.",
+      "width": 0.602,
+      "height": 0.197
+    },
+    "acantholimon_03": {
+      "group": "acantholimon",
+      "taxon": "Acantholimon spp.",
+      "width": 0.488,
+      "height": 0.155
+    },
+    "verbascum_01": {
+      "group": "verbascum",
+      "taxon": "Verbascum speciosum",
+      "width": 0.744,
+      "height": 0.096
+    },
+    "verbascum_02": {
+      "group": "verbascum",
+      "taxon": "Verbascum speciosum",
+      "width": 0.87,
+      "height": 0.877
+    },
+    "verbascum_03": {
+      "group": "verbascum",
+      "taxon": "Verbascum speciosum",
+      "width": 0.764,
+      "height": 0.754
+    },
+    "achillea_01": {
+      "group": "achillea",
+      "taxon": "Achillea biebersteinii",
+      "width": 0.576,
+      "height": 0.506
+    },
+    "achillea_02": {
+      "group": "achillea",
+      "taxon": "Achillea biebersteinii",
+      "width": 0.435,
+      "height": 0.368
+    },
+    "achillea_03": {
+      "group": "achillea",
+      "taxon": "Achillea biebersteinii",
+      "width": 0.577,
+      "height": 0.501
+    },
+    "centaurea_01": {
+      "group": "centaurea",
+      "taxon": "Centaurea depressa",
+      "width": 0.28,
+      "height": 0.269
+    },
+    "centaurea_02": {
+      "group": "centaurea",
+      "taxon": "Centaurea depressa",
+      "width": 0.425,
+      "height": 0.328
+    },
+    "centaurea_03": {
+      "group": "centaurea",
+      "taxon": "Centaurea depressa",
+      "width": 0.329,
+      "height": 0.3
+    },
+    "rheum_01": {
+      "group": "rheum",
+      "taxon": "Rheum ribes",
+      "width": 1.109,
+      "height": 0.339
+    },
+    "rheum_02": {
+      "group": "rheum",
+      "taxon": "Rheum ribes",
+      "width": 0.855,
+      "height": 0.553
+    },
+    "rheum_03": {
+      "group": "rheum",
+      "taxon": "Rheum ribes",
+      "width": 1.043,
+      "height": 0.782
+    },
+    "trifolium_01": {
+      "group": "trifolium",
+      "taxon": "Trifolium ambiguum",
+      "width": 0.272,
+      "height": 0.269
+    },
+    "trifolium_02": {
+      "group": "trifolium",
+      "taxon": "Trifolium ambiguum",
+      "width": 0.305,
+      "height": 0.272
+    },
+    "trifolium_03": {
+      "group": "trifolium",
+      "taxon": "Trifolium ambiguum",
+      "width": 0.25,
+      "height": 0.228
+    },
+    "rosa_01": {
+      "group": "rosa",
+      "taxon": "Rosa canina",
+      "width": 1.084,
+      "height": 1.314
+    },
+    "rosa_02": {
+      "group": "rosa",
+      "taxon": "Rosa canina",
+      "width": 1.034,
+      "height": 1.077
+    },
+    "wild_dry_01": {
+      "group": "wild_dry",
+      "taxon": "Stipa / Koeleria / forb remnants",
+      "width": 0.82,
+      "height": 0.394
+    },
+    "wild_dry_02": {
+      "group": "wild_dry",
+      "taxon": "Stipa / Koeleria / forb remnants",
+      "width": 0.688,
+      "height": 0.423
+    },
+    "wild_dry_03": {
+      "group": "wild_dry",
+      "taxon": "Stipa / Koeleria / forb remnants",
+      "width": 0.584,
+      "height": 0.341
+    },
+    "wild_dry_04": {
+      "group": "wild_dry",
+      "taxon": "Stipa / Koeleria / forb remnants",
+      "width": 0.57,
+      "height": 0.421
+    },
+    "wild_dry_05": {
+      "group": "wild_dry",
+      "taxon": "Stipa / Koeleria / forb remnants",
+      "width": 0.603,
+      "height": 0.373
+    },
+    "wild_dry_06": {
+      "group": "wild_dry",
+      "taxon": "Stipa / Koeleria / forb remnants",
+      "width": 0.678,
+      "height": 0.407
+    },
+    "rock_01": {
+      "group": "rock",
+      "taxon": "",
+      "width": 1.664,
+      "height": 0.317
+    },
+    "rock_02": {
+      "group": "rock",
+      "taxon": "",
+      "width": 1.214,
+      "height": 0.42
+    },
+    "rock_03": {
+      "group": "rock",
+      "taxon": "",
+      "width": 1.472,
+      "height": 0.527
+    },
+    "rock_04": {
+      "group": "rock",
+      "taxon": "",
+      "width": 2.275,
+      "height": 1.051
+    },
+    "rock_05": {
+      "group": "rock",
+      "taxon": "",
+      "width": 1.652,
+      "height": 0.854
+    },
+    "rock_06": {
+      "group": "rock",
+      "taxon": "",
+      "width": 0.896,
+      "height": 0.45
+    },
+    "rock_07": {
+      "group": "rock",
+      "taxon": "",
+      "width": 1.435,
+      "height": 0.52
+    },
+    "rock_08": {
+      "group": "rock",
+      "taxon": "",
+      "width": 1.933,
+      "height": 0.909
+    },
+    "rock_09": {
+      "group": "rock",
+      "taxon": "",
+      "width": 1.57,
+      "height": 0.326
+    },
+    "rock_10": {
+      "group": "rock",
+      "taxon": "",
+      "width": 1.952,
+      "height": 0.639
+    },
+    "rock_11": {
+      "group": "rock",
+      "taxon": "",
+      "width": 2.044,
+      "height": 0.976
+    },
+    "rock_12": {
+      "group": "rock",
+      "taxon": "",
+      "width": 2.266,
+      "height": 0.883
+    },
+    "stone_01": {
+      "group": "stone",
+      "taxon": "",
+      "width": 0.164,
+      "height": 0.042
+    },
+    "stone_02": {
+      "group": "stone",
+      "taxon": "",
+      "width": 0.061,
+      "height": 0.012
+    },
+    "stone_03": {
+      "group": "stone",
+      "taxon": "",
+      "width": 0.103,
+      "height": 0.017
+    },
+    "stone_04": {
+      "group": "stone",
+      "taxon": "",
+      "width": 0.157,
+      "height": 0.021
+    },
+    "stone_05": {
+      "group": "stone",
+      "taxon": "",
+      "width": 0.159,
+      "height": 0.073
+    },
+    "stone_06": {
+      "group": "stone",
+      "taxon": "",
+      "width": 0.084,
+      "height": 0.021
+    },
+    "stone_07": {
+      "group": "stone",
+      "taxon": "",
+      "width": 0.143,
+      "height": 0.044
+    },
+    "stone_08": {
+      "group": "stone",
+      "taxon": "",
+      "width": 0.165,
+      "height": 0.023
+    },
+    "branch_01": {
+      "group": "branch",
+      "taxon": "",
+      "width": 1.37,
+      "height": 0.342
+    },
+    "branch_02": {
+      "group": "branch",
+      "taxon": "",
+      "width": 0.829,
+      "height": 0.222
+    },
+    "branch_03": {
+      "group": "branch",
+      "taxon": "",
+      "width": 1.41,
+      "height": 0.327
+    },
+    "branch_04": {
+      "group": "branch",
+      "taxon": "",
+      "width": 1.142,
+      "height": 0.25
+    },
+    "branch_05": {
+      "group": "branch",
+      "taxon": "",
+      "width": 0.835,
+      "height": 0.208
+    },
+    "dry_tuft_01": {
+      "group": "dry_tuft",
+      "taxon": "",
+      "width": 0.374,
+      "height": 0.153
+    },
+    "dry_tuft_02": {
+      "group": "dry_tuft",
+      "taxon": "",
+      "width": 0.359,
+      "height": 0.204
+    },
+    "dry_tuft_03": {
+      "group": "dry_tuft",
+      "taxon": "",
+      "width": 0.417,
+      "height": 0.222
+    },
+    "dry_tuft_04": {
+      "group": "dry_tuft",
+      "taxon": "",
+      "width": 0.451,
+      "height": 0.262
+    }
+  },
+  "groups": {
+    "astragalus": [
+      "astragalus_01",
+      "astragalus_02",
+      "astragalus_03",
+      "astragalus_04"
+    ],
+    "thymus": [
+      "thymus_01",
+      "thymus_02",
+      "thymus_03"
+    ],
+    "festuca": [
+      "festuca_01",
+      "festuca_02",
+      "festuca_03",
+      "festuca_04",
+      "festuca_05",
+      "festuca_06"
+    ],
+    "poa": [
+      "poa_01",
+      "poa_02",
+      "poa_03",
+      "poa_04",
+      "poa_05"
+    ],
+    "artemisia": [
+      "artemisia_01",
+      "artemisia_02",
+      "artemisia_03",
+      "artemisia_04"
+    ],
+    "acantholimon": [
+      "acantholimon_01",
+      "acantholimon_02",
+      "acantholimon_03"
+    ],
+    "verbascum": [
+      "verbascum_01",
+      "verbascum_02",
+      "verbascum_03"
+    ],
+    "achillea": [
+      "achillea_01",
+      "achillea_02",
+      "achillea_03"
+    ],
+    "centaurea": [
+      "centaurea_01",
+      "centaurea_02",
+      "centaurea_03"
+    ],
+    "rheum": [
+      "rheum_01",
+      "rheum_02",
+      "rheum_03"
+    ],
+    "trifolium": [
+      "trifolium_01",
+      "trifolium_02",
+      "trifolium_03"
+    ],
+    "rosa": [
+      "rosa_01",
+      "rosa_02"
+    ],
+    "wild_dry": [
+      "wild_dry_01",
+      "wild_dry_02",
+      "wild_dry_03",
+      "wild_dry_04",
+      "wild_dry_05",
+      "wild_dry_06"
+    ],
+    "rock": [
+      "rock_01",
+      "rock_02",
+      "rock_03",
+      "rock_04",
+      "rock_05",
+      "rock_06",
+      "rock_07",
+      "rock_08",
+      "rock_09",
+      "rock_10",
+      "rock_11",
+      "rock_12"
+    ],
+    "stone": [
+      "stone_01",
+      "stone_02",
+      "stone_03",
+      "stone_04",
+      "stone_05",
+      "stone_06",
+      "stone_07",
+      "stone_08"
+    ],
+    "branch": [
+      "branch_01",
+      "branch_02",
+      "branch_03",
+      "branch_04",
+      "branch_05"
+    ],
+    "dry_tuft": [
+      "dry_tuft_01",
+      "dry_tuft_02",
+      "dry_tuft_03",
+      "dry_tuft_04"
+    ]
+  }
+}
