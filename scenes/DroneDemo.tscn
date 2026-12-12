@@ -1,0 +1,72 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/Drone.tscn" id="2_drone"]
+
+[sub_resource type="Environment" id="Environment_studio"]
+background_mode = 1
+background_color = Color(0.076, 0.102, 0.126, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.72, 0.83, 1, 1)
+ambient_light_energy = 0.46
+reflected_light_source = 2
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="Material_floor"]
+albedo_color = Color(0.137, 0.177, 0.215, 1)
+roughness = 0.93
+
+[sub_resource type="PlaneMesh" id="Plane_floor"]
+material = SubResource("Material_floor")
+size = Vector2(40, 40)
+
+[sub_resource type="LabelSettings" id="Label_help"]
+font_size = 20
+font_color = Color(0.91, 0.94, 0.97, 1)
+shadow_size = 3
+shadow_color = Color(0.02, 0.03, 0.04, 0.8)
+
+[node name="DroneDemo" type="Node3D"]
+
+[node name="Studio" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_studio")
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+mesh = SubResource("Plane_floor")
+
+[node name="Drone" parent="." instance=ExtResource("2_drone")]
+position = Vector3(0, 0.63, 0)
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(0.28, 1.32, 2.8)
+rotation_degrees = Vector3(-13.5, 5.7, 0)
+projection = 1
+current = true
+size = 1.55
+near = 0.02
+far = 45.0
+
+[node name="Key" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -33, 0)
+light_color = Color(1, 0.9, 0.79, 1)
+light_energy = 1.55
+shadow_enabled = true
+directional_shadow_max_distance = 10.0
+
+[node name="Rim" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-39, 145, 0)
+light_color = Color(0.63, 0.79, 1, 1)
+light_energy = 0.85
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Title" type="Label" parent="HUD"]
+offset_left = 32.0
+offset_top = 28.0
+text = "ÇAŞIR-AI · Dron"
+theme_override_font_sizes/font_size = 30
+
+[node name="Controls" type="Label" parent="HUD"]
+offset_left = 34.0
+offset_top = 72.0
+text = "← Sol     → Sağ     ↑ Yukarı     ↓ Aşağı"
+label_settings = SubResource("Label_help")

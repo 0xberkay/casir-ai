@@ -1,0 +1,151 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/Environment.tscn" id="2_env"]
+[ext_resource type="Script" path="res://scripts/environment/terrain.gd" id="3_terrain"]
+[ext_resource type="Script" path="res://scripts/environment/vegetation_scatter.gd" id="4_scatter"]
+[ext_resource type="Script" path="res://scripts/camera/free_camera.gd" id="5_cam"]
+[ext_resource type="Script" path="res://scripts/ml/annotation_registry.gd" id="6_reg"]
+[ext_resource type="Script" path="res://scripts/ml/ml_capture_rig.gd" id="7_ml"]
+
+[ext_resource type="Script" path="res://scripts/environment/erzurum_ecosystem.gd" id="8_eco"]
+[ext_resource type="PackedScene" path="res://scenes/Drone.tscn" id="9_drone"]
+[ext_resource type="Script" path="res://scripts/environment/forest.gd" id="10_forest"]
+[ext_resource type="AudioStream" path="res://assets/audio/plateau_wind.wav" id="11_wind"]
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="Wind" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11_wind")
+volume_db = -21.0
+bus = &"SFX"
+
+[node name="InterfaceSound" type="AudioStreamPlayer" parent="."]
+volume_db = -18.0
+bus = &"SFX"
+
+[node name="Environment" parent="." instance=ExtResource("2_env")]
+
+[node name="Terrain" type="Node3D" parent="."]
+script = ExtResource("3_terrain")
+
+[node name="AnnotationRegistry" type="Node" parent="."]
+script = ExtResource("6_reg")
+
+[node name="Vegetation" type="Node3D" parent="."]
+script = ExtResource("4_scatter")
+terrain_path = NodePath("../Terrain")
+registry_path = NodePath("../AnnotationRegistry")
+legacy_terrain_cover = false
+auto_generate = false
+
+[node name="Forest" type="Node3D" parent="."]
+script = ExtResource("10_forest")
+
+[node name="ErzurumEcosystem" type="Node3D" parent="."]
+script = ExtResource("8_eco")
+
+[node name="FreeCamera" type="Camera3D" parent="."]
+current = true
+script = ExtResource("5_cam")
+terrain_path = NodePath("../Terrain")
+
+[node name="Drone" parent="." node_paths=PackedStringArray("terrain") instance=ExtResource("9_drone")]
+terrain = NodePath("../Terrain")
+
+[node name="MLCaptureRig" type="Node3D" parent="."]
+script = ExtResource("7_ml")
+registry_path = NodePath("../AnnotationRegistry")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="DroneStatus" type="Label" parent="HUD"]
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = -34.0
+offset_right = 520.0
+offset_bottom = -8.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.9)
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 16
+text = "Motor kapalı   |   F2 motor   |   R kalkış/iniş   |   F5 ses açık"
+
+[node name="Info" type="Label" parent="HUD"]
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 1400.0
+offset_bottom = 32.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_font_sizes/font_size = 14
+text = "loading..."
+
+[node name="Help" type="Label" parent="HUD"]
+offset_left = 10.0
+offset_top = 40.0
+offset_right = 600.0
+offset_bottom = 400.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_font_sizes/font_size = 14
+text = "ÇAŞIR-AI Faz 1 — serbest kamera
+WASD hareket | sağ tık basılı / Tab: fare ile bakış
+E/Space yüksel | Q/C alçal | Shift hızlı | Alt yavaş | tekerlek: hız
+1 yer seviyesi | 2 eğik hava | 3 dik üst | 4 genel manzara | 6 dere | 7 taşlık | 8 patika | 9 çamlık | 0 kavaklık
+F3 gölge mesafesi | F4 çimen gölgesi | F8 anotasyon JSON
+F5 ses efektlerini aç/kapat
+F6 serbest / dron önü / takip kamerası
+F7 mantar renklerini aç/kapat
+F2 motoru aç/kapat | R kalkış/iniş
+Dron görünümlerinde W/S ileri/geri | A/D burnu çevir
+←/→ yana kay | ↑/↓ yüksel/alçal
+F9 ML SubViewport karesi | F10 Dataset Studio | F11 otonom arama | G final raporu | F12 ekran görüntüsü | F1 yardım"
+
+[node name="DatasetStudio" type="Button" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -180.0
+offset_top = 42.0
+offset_right = -14.0
+offset_bottom = 75.0
+grow_horizontal = 0
+focus_mode = 0
+text = "Dataset Studio  ·  F10"
+
+
+[node name="AutonomousSurvey" type="Button" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -224.0
+offset_top = 82.0
+offset_right = -14.0
+offset_bottom = 116.0
+grow_horizontal = 0
+focus_mode = 0
+text = "Otonom mantar ara  ·  F11"
+
+[node name="SurveyStatus" type="Label" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -368.0
+offset_top = 122.0
+offset_right = -14.0
+offset_bottom = 158.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.96)
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 2
+autowrap_mode = 3
+mouse_filter = 2
+
+[node name="SurveyPreview" type="TextureRect" parent="HUD"]
+visible = false
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -368.0
+offset_top = 173.0
+offset_right = -14.0
+offset_bottom = 527.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
